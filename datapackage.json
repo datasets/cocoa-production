@@ -1,0 +1,1037 @@
+{
+  "name": "cocoa-production",
+  "title": "Cocoa Production by Country",
+  "description": "How much cocoa each country harvests, year by year since 1961, with the area and yield. Ghana's harvest halved in three years, from more than 1 million tonnes in 2021 to 530,000 in 2024.",
+  "keywords": [
+    "cocoa production by country",
+    "largest cocoa producers",
+    "cocoa producing countries",
+    "ghana cocoa production",
+    "ivory coast cocoa production",
+    "ecuador cocoa production",
+    "world cocoa production",
+    "cocoa beans harvest"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FAO, FAOSTAT: Production: Crops and livestock products",
+      "path": "https://www.fao.org/faostat/en/#data/QCL"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 550,
+    "gate": {
+      "minRows": 3844,
+      "key": [
+        "country",
+        "year"
+      ],
+      "maxKeyLoss": 0,
+      "dateField": "year",
+      "resources": {
+        "data/summary.csv": {
+          "minRows": 62,
+          "key": "country",
+          "maxKeyLoss": 0,
+          "dateField": "year"
+        },
+        "data/regions.csv": {
+          "minRows": 1314,
+          "key": [
+            "region",
+            "year"
+          ],
+          "maxKeyLoss": 0,
+          "dateField": "year"
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/summary.csv",
+      "name": "summary",
+      "title": "Latest production of cocoa beans, one row per country",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory, named as FAO names it.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Three-letter ISO 3166-1 country code.",
+            "constraints": {
+              "required": true,
+              "pattern": "[A-Z]{3}"
+            }
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Newest year in the dataset.",
+            "constraints": {
+              "required": true,
+              "minimum": 1961
+            }
+          },
+          {
+            "name": "production_tonnes",
+            "type": "number",
+            "description": "Production of cocoa beans, tonnes. In the newest year; blank if FAO has no figure for it.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "share_of_world_percent",
+            "type": "number",
+            "description": "Share of FAO's world total in that year, percent.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "ten_years_earlier",
+            "type": "number",
+            "description": "Production ten years before the newest year, tonnes.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "change_over_ten_years_percent",
+            "type": "number",
+            "description": "Change in production over those ten years, percent. Blank if either figure is missing or the earlier one is zero."
+          },
+          {
+            "name": "peak_year",
+            "type": "integer",
+            "description": "Year of the country's largest harvest since 1961. The latest one if several tie.",
+            "constraints": {
+              "required": true,
+              "minimum": 1961
+            }
+          },
+          {
+            "name": "peak",
+            "type": "number",
+            "description": "Production in that peak year, tonnes.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "last_year_with_figure",
+            "type": "integer",
+            "description": "Last year for which FAO has a production figure.",
+            "constraints": {
+              "required": true,
+              "minimum": 1961
+            }
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Where FAO got the production figure: official (reported by the country), estimated or imputed (worked out by FAO), external (from another organisation), missing. Blank if FAO gives no entry.",
+            "constraints": {
+              "enum": [
+                "official",
+                "estimated",
+                "imputed",
+                "external",
+                "missing"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/countries.csv",
+      "name": "countries",
+      "title": "Production, area and yield of cocoa beans by country and year",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or territory, named as FAO names it.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Three-letter ISO 3166-1 country code. Blank for former states.",
+            "constraints": {
+              "pattern": "[A-Z]{3}"
+            }
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "country, or former state for a country that no longer exists in that form.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "country",
+                "former state"
+              ]
+            }
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year FAO gives the harvest to.",
+            "constraints": {
+              "required": true,
+              "minimum": 1961
+            }
+          },
+          {
+            "name": "production_tonnes",
+            "type": "number",
+            "description": "Production of cocoa beans, tonnes. Blank if FAO has no figure.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "area_harvested_ha",
+            "type": "number",
+            "description": "Area harvested, hectares. Often estimated.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "yield_kg_per_ha",
+            "type": "number",
+            "description": "Yield, kilograms per hectare harvested. Divide by 1,000 for tonnes per hectare.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Where FAO got the production figure: official (reported by the country), estimated or imputed (worked out by FAO), external (from another organisation), missing. Blank if FAO gives no entry.",
+            "constraints": {
+              "enum": [
+                "official",
+                "estimated",
+                "imputed",
+                "external",
+                "missing"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/regions.csv",
+      "name": "regions",
+      "title": "Production, area and yield of cocoa beans for the world and regions",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "region",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "region",
+            "type": "string",
+            "description": "World, continent, region or group, named as FAO names it.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "region_type",
+            "type": "string",
+            "description": "world, continent, subregion, country group (such as Least Developed Countries) or combined area (China with Hong Kong, Macao and Taiwan).",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "world",
+                "continent",
+                "subregion",
+                "country group",
+                "combined area"
+              ]
+            }
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year FAO gives the harvest to.",
+            "constraints": {
+              "required": true,
+              "minimum": 1961
+            }
+          },
+          {
+            "name": "production_tonnes",
+            "type": "number",
+            "description": "Production of cocoa beans, tonnes.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "area_harvested_ha",
+            "type": "number",
+            "description": "Area harvested, hectares.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "yield_kg_per_ha",
+            "type": "number",
+            "description": "Yield, kilograms per hectare harvested.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "ghana",
+      "title": "Ghana's cocoa harvest halved in three years, from 1 million tonnes to 530,000",
+      "description": "Cocoa beans harvested in Ghana each year, in thousand tonnes. The 2021 harvest, 1,047,000 tonnes, is the largest in the series. In 2024 it was 530,000, the smallest since 2003. The figures for 2022 to 2024 come from an outside body rather than from Ghana's government.",
+      "resources": [
+        "countries"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 360,
+        "transform": [
+          {
+            "filter": {
+              "field": "country",
+              "oneOf": [
+                "Ghana"
+              ]
+            }
+          },
+          {
+            "filter": "isValid(datum.production_tonnes) && datum.production_tonnes !== ''"
+          },
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "x"
+          },
+          {
+            "calculate": "toNumber(datum.production_tonnes) / 1000",
+            "as": "v"
+          },
+          {
+            "calculate": "datum.country === 'Ghana' ? 'Ghana' : ''",
+            "as": "lab"
+          },
+          {
+            "calculate": "datum.lab === 'Ghana' ? 0 : 0",
+            "as": "ldy"
+          },
+          {
+            "window": [
+              {
+                "op": "lag",
+                "field": "x",
+                "as": "px"
+              }
+            ],
+            "sort": [
+              {
+                "field": "x"
+              }
+            ],
+            "groupby": [
+              "lab"
+            ]
+          },
+          {
+            "calculate": "isValid(datum.px) && datum.x - datum.px > 1.5 ? 1 : 0",
+            "as": "brk"
+          },
+          {
+            "window": [
+              {
+                "op": "sum",
+                "field": "brk",
+                "as": "seg"
+              }
+            ],
+            "sort": [
+              {
+                "field": "x"
+              }
+            ],
+            "groupby": [
+              "lab"
+            ]
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "x",
+            "type": "quantitative",
+            "title": null,
+            "axis": {
+              "grid": false,
+              "tickCount": 8,
+              "format": "d"
+            },
+            "scale": {
+              "nice": false,
+              "domainMax": 2027,
+              "zero": false
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.5
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Thousand tonnes of cocoa beans",
+                "scale": {
+                  "zero": true,
+                  "domainMax": 1200
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "color": {
+                "field": "lab",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Ghana"
+                  ],
+                  "range": [
+                    "#111827"
+                  ]
+                }
+              },
+              "detail": {
+                "field": "seg",
+                "type": "nominal"
+              },
+              "tooltip": [
+                {
+                  "field": "lab",
+                  "title": "Country"
+                },
+                {
+                  "field": "x",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "title": "Thousand tonnes of cocoa beans",
+                  "format": ",.0f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "joinaggregate": [
+                  {
+                    "op": "count",
+                    "as": "nseg"
+                  }
+                ],
+                "groupby": [
+                  "lab",
+                  "seg"
+                ]
+              },
+              {
+                "filter": "datum.nseg === 1"
+              }
+            ],
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 22,
+              "opacity": 1
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Thousand tonnes of cocoa beans",
+                "scale": {
+                  "zero": true,
+                  "domainMax": 1200
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "color": {
+                "field": "lab",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Ghana"
+                  ],
+                  "range": [
+                    "#111827"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "x": 2021,
+                  "v": 1047.385,
+                  "t": "1,047,000"
+                }
+              ]
+            },
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dy": -8,
+              "fontSize": 12,
+              "color": "#4b5563",
+              "lineBreak": "\n"
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Thousand tonnes of cocoa beans",
+                "scale": {
+                  "zero": true,
+                  "domainMax": 1200
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "text": {
+                "field": "t"
+              }
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "x": 2024,
+                  "v": 530,
+                  "t": "530,000"
+                }
+              ]
+            },
+            "mark": {
+              "type": "text",
+              "align": "center",
+              "dy": 18,
+              "fontSize": 12,
+              "color": "#4b5563",
+              "lineBreak": "\n"
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Thousand tonnes of cocoa beans",
+                "scale": {
+                  "zero": true,
+                  "domainMax": 1200
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "text": {
+                "field": "t"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "top-growers",
+      "title": "Ivory Coast grows more than a third of the world's cocoa: 1.9 million tonnes in 2024",
+      "description": "The ten largest harvests of cocoa beans in 2024, in thousand tonnes. Ivory Coast had 36% of the world total of 5.2 million tonnes. FAO puts Indonesia second, but the International Cocoa Organization counted only about 180,000 tonnes there in 2023/24, which would put Ghana second.",
+      "resources": [
+        "summary"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": {
+          "step": 24
+        },
+        "transform": [
+          {
+            "filter": "isValid(datum.production_tonnes) && datum.production_tonnes !== ''"
+          },
+          {
+            "calculate": "(toNumber(datum.production_tonnes)) / 1000",
+            "as": "v"
+          },
+          {
+            "calculate": "datum.country === \"Côte d'Ivoire\" ? 'Ivory Coast' : datum.country",
+            "as": "lab"
+          },
+          {
+            "window": [
+              {
+                "op": "row_number",
+                "as": "rank"
+              }
+            ],
+            "sort": [
+              {
+                "field": "v",
+                "order": "descending"
+              }
+            ]
+          },
+          {
+            "filter": "datum.rank <= 10"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "lab",
+            "type": "nominal",
+            "title": null,
+            "sort": {
+              "field": "v",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": {
+              "ticks": false,
+              "domain": false,
+              "labelLimit": 220,
+              "labelFontSize": 12
+            }
+          },
+          "x": {
+            "field": "v",
+            "type": "quantitative",
+            "title": "Thousand tonnes of cocoa beans, 2024",
+            "axis": {
+              "tickCount": 6,
+              "grid": false
+            },
+            "scale": {
+              "domainMax": 2150
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "color": {
+                "condition": {
+                  "test": {
+                    "field": "lab",
+                    "oneOf": [
+                      "Ivory Coast"
+                    ]
+                  },
+                  "value": "#111827"
+                },
+                "value": "#b6bcc6"
+              },
+              "tooltip": [
+                {
+                  "field": "lab",
+                  "title": "Country"
+                },
+                {
+                  "field": "v",
+                  "title": "Thousand tonnes of cocoa beans, 2024",
+                  "format": ",.0f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": {
+                "expr": "datum.v < 0 ? 'right' : 'left'"
+              },
+              "dx": {
+                "expr": "datum.v < 0 ? -5 : 5"
+              },
+              "fontSize": 12,
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "v",
+                "type": "quantitative",
+                "format": ",.0f"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "ecuador",
+      "title": "Ecuador's cocoa harvest tripled from 132,000 tonnes in 2010 to 404,000 in 2024",
+      "description": "Cocoa beans harvested each year, in thousand tonnes. Ecuador was seventh in the world as recently as 2018. It has since passed Brazil, Cameroon and Nigeria to become the fourth-largest grower. Its yield doubled from 0.37 to 0.75 tonnes a hectare between 2010 and 2024.",
+      "resources": [
+        "countries"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 360,
+        "transform": [
+          {
+            "filter": {
+              "field": "country",
+              "oneOf": [
+                "Ecuador",
+                "Nigeria",
+                "Cameroon",
+                "Brazil"
+              ]
+            }
+          },
+          {
+            "filter": "isValid(datum.production_tonnes) && datum.production_tonnes !== ''"
+          },
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "x"
+          },
+          {
+            "calculate": "toNumber(datum.production_tonnes) / 1000",
+            "as": "v"
+          },
+          {
+            "calculate": "datum.country === 'Ecuador' ? 'Ecuador' : datum.country === 'Nigeria' ? 'Nigeria' : datum.country === 'Cameroon' ? 'Cameroon' : datum.country === 'Brazil' ? 'Brazil' : ''",
+            "as": "lab"
+          },
+          {
+            "calculate": "datum.lab === 'Ecuador' ? -4 : datum.lab === 'Nigeria' ? -3 : datum.lab === 'Cameroon' ? 5 : datum.lab === 'Brazil' ? 7 : 0",
+            "as": "ldy"
+          },
+          {
+            "filter": "datum.x >= 1990"
+          },
+          {
+            "window": [
+              {
+                "op": "lag",
+                "field": "x",
+                "as": "px"
+              }
+            ],
+            "sort": [
+              {
+                "field": "x"
+              }
+            ],
+            "groupby": [
+              "lab"
+            ]
+          },
+          {
+            "calculate": "isValid(datum.px) && datum.x - datum.px > 1.5 ? 1 : 0",
+            "as": "brk"
+          },
+          {
+            "window": [
+              {
+                "op": "sum",
+                "field": "brk",
+                "as": "seg"
+              }
+            ],
+            "sort": [
+              {
+                "field": "x"
+              }
+            ],
+            "groupby": [
+              "lab"
+            ]
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "x",
+            "type": "quantitative",
+            "title": null,
+            "axis": {
+              "grid": false,
+              "tickCount": 8,
+              "format": "d"
+            },
+            "scale": {
+              "nice": false,
+              "domainMin": 1990
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.5
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Thousand tonnes of cocoa beans",
+                "scale": {
+                  "zero": true,
+                  "domainMax": 500
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "color": {
+                "field": "lab",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Ecuador",
+                    "Nigeria",
+                    "Cameroon",
+                    "Brazil"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#2563eb",
+                    "#c2410c",
+                    "#8b929d"
+                  ]
+                }
+              },
+              "detail": {
+                "field": "seg",
+                "type": "nominal"
+              },
+              "tooltip": [
+                {
+                  "field": "lab",
+                  "title": "Country"
+                },
+                {
+                  "field": "x",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "title": "Thousand tonnes of cocoa beans",
+                  "format": ",.0f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "joinaggregate": [
+                  {
+                    "op": "count",
+                    "as": "nseg"
+                  }
+                ],
+                "groupby": [
+                  "lab",
+                  "seg"
+                ]
+              },
+              {
+                "filter": "datum.nseg === 1"
+              }
+            ],
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 22,
+              "opacity": 1
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Thousand tonnes of cocoa beans",
+                "scale": {
+                  "zero": true,
+                  "domainMax": 500
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "color": {
+                "field": "lab",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Ecuador",
+                    "Nigeria",
+                    "Cameroon",
+                    "Brazil"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#2563eb",
+                    "#c2410c",
+                    "#8b929d"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "joinaggregate": [
+                  {
+                    "op": "max",
+                    "field": "x",
+                    "as": "lastx"
+                  }
+                ],
+                "groupby": [
+                  "lab"
+                ]
+              },
+              {
+                "filter": "datum.x - datum.lastx == 0"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "baseline": "middle",
+              "dx": 7,
+              "dy": {
+                "expr": "datum.ldy"
+              },
+              "fontSize": 13,
+              "fontWeight": "bold"
+            },
+            "encoding": {
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "Thousand tonnes of cocoa beans",
+                "scale": {
+                  "zero": true,
+                  "domainMax": 500
+                },
+                "axis": {
+                  "tickCount": 6,
+                  "format": ",.0f"
+                }
+              },
+              "text": {
+                "field": "lab"
+              },
+              "color": {
+                "field": "lab",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Ecuador",
+                    "Nigeria",
+                    "Cameroon",
+                    "Brazil"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#2563eb",
+                    "#c2410c",
+                    "#8b929d"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

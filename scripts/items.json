@@ -1,0 +1,16 @@
+{
+ "file": "countries",
+ "tolerance": 0.01,
+ "max_absent_share": 0.03,
+ "max_world_change": 0.4,
+ "keep": [
+  ["661", "5510"],
+  ["661", "5312"],
+  ["661", "5412"]
+ ],
+ "columns": [
+  {"name": "production_tonnes", "item": "661", "element": "5510", "unit": "t"},
+  {"name": "area_harvested_ha", "item": "661", "element": "5312", "unit": "ha"},
+  {"name": "yield_kg_per_ha", "item": "661", "element": "5412", "unit": "kg/ha"}
+ ]
+}

@@ -1,0 +1,1315 @@
+region,region_type,year,production_tonnes,area_harvested_ha,yield_kg_per_ha
+World,world,1961,1186344,4403381,269.4
+World,world,1962,1213517,4468672,271.6
+World,world,1963,1280491,4515935,283.5
+World,world,1964,1544590,4544137,339.9
+World,world,1965,1229159,4591284,267.7
+World,world,1966,1344376,4076650,329.8
+World,world,1967,1390511,4220776,329.4
+World,world,1968,1246581,4079239,305.6
+World,world,1969,1418863,4260037,333.1
+World,world,1970,1543399,4358444,354.1
+World,world,1971,1638853,4423250,370.5
+World,world,1972,1510723,4299294,351.4
+World,world,1973,1402063,4316614,324.8
+World,world,1974,1556439,4398742,353.8
+World,world,1975,1561625,4360617,358.1
+World,world,1976,1366511,4309551,317.1
+World,world,1977,1452505,4436702,327.4
+World,world,1978,1495374,4581485,326.4
+World,world,1979,1659869,4632686,358.3
+World,world,1980,1670637,4740285,352.4
+World,world,1981,1735254,4848246,357.9
+World,world,1982,1615319,4678307,345.3
+World,world,1983,1604641,4658864,344.4
+World,world,1984,1810579,4768084,379.7
+World,world,1985,2013982,5045942,399.1
+World,world,1986,2118377,5247548,403.7
+World,world,1987,2055901,5274994,389.7
+World,world,1988,2563305,5655093,453.3
+World,world,1989,2640977,5514886,478.9
+World,world,1990,2532122,5721260,442.6
+World,world,1991,2521945.83,5654464,446
+World,world,1992,2677030.92,5726224,467.5
+World,world,1993,2672283.72,5675475,470.8
+World,world,1994,2671268.65,5762503,463.6
+World,world,1995,2985764.79,6556125,455.4
+World,world,1996,3237670.67,6652958,486.7
+World,world,1997,3017083.12,6435944,468.8
+World,world,1998,3302840.27,6672749,495
+World,world,1999,2975444.16,6862087,433.6
+World,world,2000,3338446.71,7613597,438.5
+World,world,2001,3222354.04,7149273,450.7
+World,world,2002,3298178.12,7013879,470.2
+World,world,2003,3705144.75,7693380,481.6
+World,world,2004,4069753.28,8514052,478
+World,world,2005,4043867.67,8706713,464.5
+World,world,2006,4299922.41,8514758,505
+World,world,2007,3898909.87,8644002,451.1
+World,world,2008,4265983.94,9561187,446.2
+World,world,2009,4211454.86,9437648,446.2
+World,world,2010,4328769.53,9592214,451.3
+World,world,2011,4553617.54,10252360,444.2
+World,world,2012,4613754.52,10313477,447.4
+World,world,2013,4486395.35,10177105,440.8
+World,world,2014,4742114.16,10577940,448.3
+World,world,2015,4817236.1,10957003,439.6
+World,world,2016,4777618.84,11030559,433.1
+World,world,2017,5235269.43,11499069,455.3
+World,world,2018,5505866.86,11410703,482.5
+World,world,2019,5520075.04,11351146,486.3
+World,world,2020,5683749.12,11684060,486.5
+World,world,2021,5771232.95,11943200,483.2
+World,world,2022,5622905.92,11718621,479.8
+World,world,2023,5123485.83,10763237,476
+World,world,2024,5233245.33,11009545,475.3
+Africa,continent,1961,835368,3293200,253.7
+Africa,continent,1962,867170,3359485,258.1
+Africa,continent,1963,922621,3393260,271.9
+Africa,continent,1964,1190061,3444506,345.5
+Africa,continent,1965,874245,3445035,253.8
+Africa,continent,1966,969648,3014710,321.6
+Africa,continent,1967,982906,3116098,315.4
+Africa,continent,1968,855617,2992380,285.9
+Africa,continent,1969,1004663,3149332,319
+Africa,continent,1970,1120835,3197770,350.5
+Africa,continent,1971,1178239,3274201,359.9
+Africa,continent,1972,1036633,3152027,328.9
+Africa,continent,1973,966647,3188452,303.2
+Africa,continent,1974,1024998,3149467,325.5
+Africa,continent,1975,1004331,3183480,315.5
+Africa,continent,1976,876150,3165756,276.8
+Africa,continent,1977,935141,3258969,286.9
+Africa,continent,1978,909069,3310327,274.6
+Africa,continent,1979,1014544,3362586,301.7
+Africa,continent,1980,1025805,3431999,298.9
+Africa,continent,1981,1063505,3488706,304.8
+Africa,continent,1982,886804,3234722,274.2
+Africa,continent,1983,890274,3144365,283.1
+Africa,continent,1984,1073104,3222015,333.1
+Africa,continent,1985,1091393,3407355,320.3
+Africa,continent,1986,1172902,3476709,337.4
+Africa,continent,1987,1202157,3402122,353.4
+Africa,continent,1988,1527569,3685513,414.5
+Africa,continent,1989,1526251,3492617,437
+Africa,continent,1990,1521760,3620696,420.3
+Africa,continent,1991,1437082.29,3463522,414.9
+Africa,continent,1992,1557615.49,3455815,450.7
+Africa,continent,1993,1507815.45,3375265,446.7
+Africa,continent,1994,1573019.6,3489618,450.8
+Africa,continent,1995,1909831.24,4236009,450.9
+Africa,continent,1996,2145524.57,4432727,484
+Africa,continent,1997,1940483.92,4210653,460.9
+Africa,continent,1998,2171507.6,4505870,481.9
+Africa,continent,1999,1993327.57,4526404,440.4
+Africa,continent,2000,2350853.75,5052897,465.2
+Africa,continent,2001,2114767.84,4656782,454.1
+Africa,continent,2002,2140544.65,4642420,461.1
+Africa,continent,2003,2444772.47,5146911,475
+Africa,continent,2004,2795670.74,5809729,481.2
+Africa,continent,2005,2719977.01,5904625,460.7
+Africa,continent,2006,2926066.87,5938685,492.7
+Africa,continent,2007,2559619.05,6050299,423.1
+Africa,continent,2008,2836711.05,6406599,442.8
+Africa,continent,2009,2709217.2,6067688,446.5
+Africa,continent,2010,2783862.95,6189578,449.8
+Africa,continent,2011,3099219.43,6674163,464.4
+Africa,continent,2012,3131100.08,6587782,475.3
+Africa,continent,2013,3017063.13,6517287,462.9
+Africa,continent,2014,3213100.51,6936963,463.2
+Africa,continent,2015,3376036.67,7238467,466.4
+Africa,continent,2016,3313292.7,7278441,455.2
+Africa,continent,2017,3745906.89,7947578,471.3
+Africa,continent,2018,3784529.7,7857940,481.6
+Africa,continent,2019,3748318.78,7786203,481.4
+Africa,continent,2020,3886236.08,8049146,482.8
+Africa,continent,2021,4034650.11,8374272,481.8
+Africa,continent,2022,3837418.49,8134396,471.8
+Africa,continent,2023,3344066.2,7263754,460.4
+Africa,continent,2024,3424757.5,7478015,458
+Americas,continent,1961,328486,1041303,315.5
+Americas,continent,1962,318316,1034058,307.8
+Americas,continent,1963,328226,1050664,312.4
+Americas,continent,1964,321409,1002602,320.6
+Americas,continent,1965,322824,1067855,302.3
+Americas,continent,1966,342394,984504,347.8
+Americas,continent,1967,372404,1017929,365.8
+Americas,continent,1968,353353,994003,355.5
+Americas,continent,1969,372910,1014885,367.4
+Americas,continent,1970,381416,1065182,358.1
+Americas,continent,1971,415586,1051136,395.4
+Americas,continent,1972,429816,1036553,414.7
+Americas,continent,1973,396443,1027093,386
+Americas,continent,1974,475892,1134589,419.4
+Americas,continent,1975,496591,1053009,471.6
+Americas,continent,1976,432360,1017489,424.9
+Americas,continent,1977,458408,1038132,441.6
+Americas,continent,1978,521229,1132002,460.4
+Americas,continent,1979,571446,1128675,506.3
+Americas,continent,1980,552693,1133798,487.5
+Americas,continent,1981,560954,1166049,481.1
+Americas,continent,1982,607052,1238979,490
+Americas,continent,1983,580952,1283531,452.6
+Americas,continent,1984,570372,1279018,445.9
+Americas,continent,1985,735514,1357098,542
+Americas,continent,1986,728876,1429723,509.8
+Americas,continent,1987,580735,1475690,393.5
+Americas,continent,1988,667119,1478129,451.3
+Americas,continent,1989,688701,1466150,469.7
+Americas,continent,1990,555441,1490651,372.6
+Americas,continent,1991,620000.54,1467071,422.6
+Americas,continent,1992,628432.42,1548094,405.9
+Americas,continent,1993,647083.08,1555783,415.9
+Americas,continent,1994,624247.05,1513119,412.6
+Americas,continent,1995,614401.39,1636578,375.4
+Americas,continent,1996,562919.11,1516930,371.1
+Americas,continent,1997,576919.08,1557098,370.5
+Americas,continent,1998,532341.27,1502417,354.3
+Americas,continent,1999,474321.44,1423567,333.2
+Americas,continent,2000,427155.09,1589307,268.8
+Americas,continent,2001,452868.94,1533847,295.3
+Americas,continent,2002,427147.22,1399176,305.3
+Americas,continent,2003,462105.39,1387801,333
+Americas,continent,2004,486337.86,1419204,342.7
+Americas,continent,2005,474903.66,1431780,331.7
+Americas,continent,2006,497371.33,1459763,340.7
+Americas,continent,2007,490995.11,1461587,335.9
+Americas,continent,2008,521476.97,1514715,344.3
+Americas,continent,2009,588909.87,1556107,378.5
+Americas,continent,2010,617095.21,1557057,396.3
+Americas,continent,2011,660268.21,1617712,408.1
+Americas,continent,2012,672726.86,1670677,402.7
+Americas,continent,2013,677512.23,1706135,397.1
+Americas,continent,2014,722930.39,1681291,430
+Americas,continent,2015,779344.88,1764757,441.6
+Americas,continent,2016,735492.78,1823739,403.3
+Americas,continent,2017,826932.91,1664236,496.9
+Americas,continent,2018,883309.29,1706113,517.7
+Americas,continent,2019,957129.13,1758689,544.2
+Americas,continent,2020,990382,1864466,531.2
+Americas,continent,2021,995806.62,1876087,530.8
+Americas,continent,2022,1044270.5,1889894,552.6
+Americas,continent,2023,1053820.92,1826809,576.9
+Americas,continent,2024,1079729.9,1857849,581.2
+Asia,continent,1961,8229,31151,264.2
+Asia,continent,1962,8117,30613,265.1
+Asia,continent,1963,8044,27769,289.7
+Asia,continent,1964,8695,29397,295.8
+Asia,continent,1965,8541,30754,277.7
+Asia,continent,1966,9392,30736,305.6
+Asia,continent,1967,9703,32144,301.9
+Asia,continent,1968,9874,31179,316.7
+Asia,continent,1969,10733,32374,331.5
+Asia,continent,1970,11558,31913,362.2
+Asia,continent,1971,12329,33947,363.2
+Asia,continent,1972,12321,43897,280.7
+Asia,continent,1973,13466,31949,421.5
+Asia,continent,1974,19791,36676,539.6
+Asia,continent,1975,22134,39578,559.3
+Asia,continent,1976,23699,43377,546.3
+Asia,continent,1977,27293,51771,527.2
+Asia,continent,1978,32977,48766,676.2
+Asia,continent,1979,43794,57868,756.8
+Asia,continent,1980,58517,87994,665
+Asia,continent,1981,75350,101645,741.3
+Asia,continent,1982,92928,117376,791.7
+Asia,continent,1983,101933,141459,720.6
+Asia,continent,1984,130156,179997,723.1
+Asia,continent,1985,147686,189965,777.4
+Asia,continent,1986,179791,242436,741.6
+Asia,continent,1987,235972,294280,801.9
+Asia,continent,1988,328452,387909,846.7
+Asia,continent,1989,373198,447035,834.8
+Asia,continent,1990,409804,504602,812.1
+Asia,continent,1991,425545,629971,675.5
+Asia,continent,1992,446846,614377,727.3
+Asia,continent,1993,475598,642749,739.9
+Asia,continent,1994,437622,665796,657.3
+Asia,continent,1995,427656,598339,714.7
+Asia,continent,1996,489180,601947,812.7
+Asia,continent,1997,453425,562376,806.3
+Asia,continent,1998,563571,554968,1015.5
+Asia,continent,1999,468228,803214,582.9
+Asia,continent,2000,509218.65,861372,591.2
+Asia,continent,2001,612544.06,858390,713.6
+Asia,continent,2002,683484.39,860095,794.7
+Asia,continent,2003,749111.63,1044173,717.4
+Asia,continent,2004,743254.78,1173792,633.2
+Asia,continent,2005,794786.86,1244167,638.8
+Asia,continent,2006,819692.8,981481,835.2
+Asia,continent,2007,793102.71,996836,795.6
+Asia,continent,2008,849932.55,1492704,569.4
+Asia,continent,2009,847357.35,1653254,512.5
+Asia,continent,2010,880834.1,1731890,508.6
+Asia,continent,2011,738361.25,1823798,404.8
+Asia,continent,2012,764119.08,1941190,393.6
+Asia,continent,2013,743422,1833588,405.4
+Asia,continent,2014,753615.18,1830529,411.7
+Asia,continent,2015,619047.85,1823384,339.5
+Asia,continent,2016,683819.2,1817852,376.2
+Asia,continent,2017,619492.94,1780335,348
+Asia,continent,2018,798502.24,1746798,457.1
+Asia,continent,2019,773095.21,1701028,454.5
+Asia,continent,2020,760465.16,1651760,460.4
+Asia,continent,2021,691796.41,1569316,440.8
+Asia,continent,2022,693071.16,1572988,440.6
+Asia,continent,2023,676266.58,1548131,436.8
+Asia,continent,2024,677328.23,1543625,438.8
+Oceania,continent,1961,14261,37727,378
+Oceania,continent,1962,19914,44516,447.3
+Oceania,continent,1963,21600,44242,488.2
+Oceania,continent,1964,24425,67632,361.1
+Oceania,continent,1965,23549,47640,494.3
+Oceania,continent,1966,22942,46700,491.3
+Oceania,continent,1967,25498,54605,467
+Oceania,continent,1968,27737,61677,449.7
+Oceania,continent,1969,30557,63446,481.6
+Oceania,continent,1970,29590,63579,465.4
+Oceania,continent,1971,32699,63966,511.2
+Oceania,continent,1972,31953,66817,478.2
+Oceania,continent,1973,25507,69120,369
+Oceania,continent,1974,35758,78010,458.4
+Oceania,continent,1975,38569,84550,456.2
+Oceania,continent,1976,34302,82929,413.6
+Oceania,continent,1977,31663,87830,360.5
+Oceania,continent,1978,32099,90390,355.1
+Oceania,continent,1979,30085,83557,360.1
+Oceania,continent,1980,33622,86494,388.7
+Oceania,continent,1981,35445,91846,385.9
+Oceania,continent,1982,28535,87230,327.1
+Oceania,continent,1983,31482,89509,351.7
+Oceania,continent,1984,36947,87054,424.4
+Oceania,continent,1985,39389,91524,430.4
+Oceania,continent,1986,36808,98680,373
+Oceania,continent,1987,37037,102902,359.9
+Oceania,continent,1988,40165,103542,387.9
+Oceania,continent,1989,52827,109084,484.3
+Oceania,continent,1990,45117,105311,428.4
+Oceania,continent,1991,39318,93901,418.7
+Oceania,continent,1992,44137,107937,408.9
+Oceania,continent,1993,41787.19,101678,411
+Oceania,continent,1994,36380,93970,387.1
+Oceania,continent,1995,33876.17,85200,397.6
+Oceania,continent,1996,40046.99,101354,395.1
+Oceania,continent,1997,46255.12,105817,437.1
+Oceania,continent,1998,35420.4,109493,323.5
+Oceania,continent,1999,39567.15,108902,363.3
+Oceania,continent,2000,51219.22,110021,465.5
+Oceania,continent,2001,42173.2,100254,420.7
+Oceania,continent,2002,47001.86,112188,419
+Oceania,continent,2003,49155.26,114495,429.3
+Oceania,continent,2004,44489.9,111327,399.6
+Oceania,continent,2005,54200.14,126141,429.7
+Oceania,continent,2006,56791.42,134830,421.2
+Oceania,continent,2007,55193,135280,408
+Oceania,continent,2008,57863.37,147169,393.2
+Oceania,continent,2009,65970.44,160600,410.8
+Oceania,continent,2010,46977.26,113689,413.2
+Oceania,continent,2011,55768.64,136687,408
+Oceania,continent,2012,45808.51,113827,402.4
+Oceania,continent,2013,48398,120095,403
+Oceania,continent,2014,52468.09,129157,406.2
+Oceania,continent,2015,42806.71,130396,328.3
+Oceania,continent,2016,45014.15,110526,407.3
+Oceania,continent,2017,42936.7,106920,401.6
+Oceania,continent,2018,39525.63,99852,395.8
+Oceania,continent,2019,41531.92,105226,394.7
+Oceania,continent,2020,46665.88,118688,393.2
+Oceania,continent,2021,48979.81,123526,396.5
+Oceania,continent,2022,48145.77,121343,396.8
+Oceania,continent,2023,49332.13,124543,396.1
+Oceania,continent,2024,51429.7,130056,395.4
+Caribbean,subregion,1961,52990,126050,420.4
+Caribbean,subregion,1962,51075,126430,404
+Caribbean,subregion,1963,56538,131940,428.5
+Caribbean,subregion,1964,56171,127190,441.6
+Caribbean,subregion,1965,40513,118750,341.2
+Caribbean,subregion,1966,42813,121840,351.4
+Caribbean,subregion,1967,40272,119140,338
+Caribbean,subregion,1968,43768,121590,360
+Caribbean,subregion,1969,38634,114190,338.3
+Caribbean,subregion,1970,53856,151640,355.2
+Caribbean,subregion,1971,45828,135440,338.4
+Caribbean,subregion,1972,51483,151590,339.6
+Caribbean,subregion,1973,49259,149120,330.3
+Caribbean,subregion,1974,51864,153190,338.6
+Caribbean,subregion,1975,45172,132940,339.8
+Caribbean,subregion,1976,45673,140490,325.1
+Caribbean,subregion,1977,46767,144690,323.2
+Caribbean,subregion,1978,51148,145814,350.8
+Caribbean,subregion,1979,48815,149798,325.9
+Caribbean,subregion,1980,39137,138749,282.1
+Caribbean,subregion,1981,44486,145308,306.1
+Caribbean,subregion,1982,48733,182309,267.3
+Caribbean,subregion,1983,56146,183983,305.2
+Caribbean,subregion,1984,56556,167416,337.8
+Caribbean,subregion,1985,47780,158045,302.3
+Caribbean,subregion,1986,50215,170298,294.9
+Caribbean,subregion,1987,57344,222352,257.9
+Caribbean,subregion,1988,51772,169410,305.6
+Caribbean,subregion,1989,60973,160183,380.6
+Caribbean,subregion,1990,57205,166339,343.9
+Caribbean,subregion,1991,59493.76,161352,368.7
+Caribbean,subregion,1992,61725,157639,391.6
+Caribbean,subregion,1993,67032,167580,400
+Caribbean,subregion,1994,75603.29,173369,436.1
+Caribbean,subregion,1995,74251.9,203292,365.2
+Caribbean,subregion,1996,74765.81,182288,410.2
+Caribbean,subregion,1997,63524.86,183701,345.8
+Caribbean,subregion,1998,70455.48,190245,370.3
+Caribbean,subregion,1999,35968.48,144669,248.6
+Caribbean,subregion,2000,48789.09,192260,253.8
+Caribbean,subregion,2001,53954.76,151127,357
+Caribbean,subregion,2002,55640.33,162698,342
+Caribbean,subregion,2003,56286.57,158348,355.5
+Caribbean,subregion,2004,57556.93,160236,359.2
+Caribbean,subregion,2005,40147.42,181111,221.7
+Caribbean,subregion,2006,56717.7,188964,300.2
+Caribbean,subregion,2007,55317.31,186226,297
+Caribbean,subregion,2008,56878,185656,306.4
+Caribbean,subregion,2009,67576.53,188012,359.4
+Caribbean,subregion,2010,72317.61,190563,379.5
+Caribbean,subregion,2011,68098.22,188538,361.2
+Caribbean,subregion,2012,88787.53,190715,465.6
+Caribbean,subregion,2013,85049.35,194145,438.1
+Caribbean,subregion,2014,89960.03,200449,448.8
+Caribbean,subregion,2015,95492.75,203284,469.8
+Caribbean,subregion,2016,101538.78,210333,482.8
+Caribbean,subregion,2017,91988.09,175484,524.2
+Caribbean,subregion,2018,92939.71,180590,514.6
+Caribbean,subregion,2019,84533.07,179513,470.9
+Caribbean,subregion,2020,83480.87,194935,428.3
+Caribbean,subregion,2021,76003.81,176555,430.5
+Caribbean,subregion,2022,81934.98,217299,377.1
+Caribbean,subregion,2023,65288.1,124671,523.7
+Caribbean,subregion,2024,63806.65,128433,496.8
+Central America,subregion,1961,40318,107383,375.5
+Central America,subregion,1962,44724,107975,414.2
+Central America,subregion,1963,43322,108603,398.9
+Central America,subregion,1964,32853,108671,302.3
+Central America,subregion,1965,31106,109748,283.4
+Central America,subregion,1966,34872,109791,317.6
+Central America,subregion,1967,34861,109503,318.4
+Central America,subregion,1968,37989,112293,338.3
+Central America,subregion,1969,34474,113635,303.4
+Central America,subregion,1970,35488,115835,306.4
+Central America,subregion,1971,35801,118548,302
+Central America,subregion,1972,45561,106665,427.1
+Central America,subregion,1973,41951,113166,370.7
+Central America,subregion,1974,43168,112488,383.8
+Central America,subregion,1975,42819,101861,420.4
+Central America,subregion,1976,39708,101687,390.5
+Central America,subregion,1977,39168,101229,386.9
+Central America,subregion,1978,59605,112331,530.6
+Central America,subregion,1979,52603,108673,484
+Central America,subregion,1980,45762,96469,474.4
+Central America,subregion,1981,39581,95433,414.8
+Central America,subregion,1982,49115,89716,547.4
+Central America,subregion,1983,40120,79038,507.6
+Central America,subregion,1984,46301,95412,485.3
+Central America,subregion,1985,61606,96619,637.6
+Central America,subregion,1986,55872,98297,568.4
+Central America,subregion,1987,53039,97143,546
+Central America,subregion,1988,67822,106282,638.1
+Central America,subregion,1989,61798,102002,605.9
+Central America,subregion,1990,54924,109941,499.6
+Central America,subregion,1991,54959.85,102872,534.3
+Central America,subregion,1992,53407.54,107856,495.2
+Central America,subregion,1993,63915.23,107922,592.2
+Central America,subregion,1994,52104.92,109186,477.2
+Central America,subregion,1995,57470.6,119752,479.9
+Central America,subregion,1996,47680.29,119640,398.5
+Central America,subregion,1997,51933.98,105915,490.3
+Central America,subregion,1998,51022.36,104544,488
+Central America,subregion,1999,47826.28,106790,447.9
+Central America,subregion,2000,34113,100395,339.8
+Central America,subregion,2001,57077.17,100977,565.3
+Central America,subregion,2002,57463.88,98430,583.8
+Central America,subregion,2003,61784.33,96561,639.8
+Central America,subregion,2004,56358.56,97388,578.7
+Central America,subregion,2005,48526,76510,634.2
+Central America,subregion,2006,51957.46,81415,638.2
+Central America,subregion,2007,52905.72,79569,664.9
+Central America,subregion,2008,63974.48,99783,641.1
+Central America,subregion,2009,74921.38,117923,635.3
+Central America,subregion,2010,65344.84,109716,595.6
+Central America,subregion,2011,58942.7,101468,580.9
+Central America,subregion,2012,56052.54,96017,583.8
+Central America,subregion,2013,52396.08,89445,585.8
+Central America,subregion,2014,44278.78,86439,512.3
+Central America,subregion,2015,47251.48,88440,534.3
+Central America,subregion,2016,46345.9,87770,528
+Central America,subregion,2017,48616.08,88748,547.8
+Central America,subregion,2018,50003.66,90109,554.9
+Central America,subregion,2019,50460.73,93068,542.2
+Central America,subregion,2020,52701.83,95979,549.1
+Central America,subregion,2021,51834.09,90854,570.5
+Central America,subregion,2022,53687.57,92384,581.1
+Central America,subregion,2023,54057.59,93576,577.7
+Central America,subregion,2024,54084.14,94226,574
+Eastern Africa,subregion,1961,1111,3800,292.4
+Eastern Africa,subregion,1962,859,3885,221.1
+Eastern Africa,subregion,1963,671,3910,171.6
+Eastern Africa,subregion,1964,762,4056,187.9
+Eastern Africa,subregion,1965,803,4235,189.6
+Eastern Africa,subregion,1966,936,4595,203.7
+Eastern Africa,subregion,1967,1097,4761,230.4
+Eastern Africa,subregion,1968,1353,5380,251.5
+Eastern Africa,subregion,1969,1483,5612,264.3
+Eastern Africa,subregion,1970,1689,5910,285.8
+Eastern Africa,subregion,1971,1701,6305,269.8
+Eastern Africa,subregion,1972,2080,6210,334.9
+Eastern Africa,subregion,1973,2019,6060,333.2
+Eastern Africa,subregion,1974,2398,6695,358.2
+Eastern Africa,subregion,1975,2401,7170,334.9
+Eastern Africa,subregion,1976,2572,7230,355.7
+Eastern Africa,subregion,1977,2283,7310,312.3
+Eastern Africa,subregion,1978,3315,9725,340.9
+Eastern Africa,subregion,1979,3008,9625,312.5
+Eastern Africa,subregion,1980,2856,9647,296.1
+Eastern Africa,subregion,1981,2949,9645,305.8
+Eastern Africa,subregion,1982,3174,9913,320.2
+Eastern Africa,subregion,1983,3425,10265,333.7
+Eastern Africa,subregion,1984,4736,10315,459.1
+Eastern Africa,subregion,1985,3741,12035,310.8
+Eastern Africa,subregion,1986,4081,12376,329.8
+Eastern Africa,subregion,1987,5203,12367,420.7
+Eastern Africa,subregion,1988,5829,13267,439.4
+Eastern Africa,subregion,1989,6415,16467,389.6
+Eastern Africa,subregion,1990,6746,20358,331.4
+Eastern Africa,subregion,1991,6811.2,21076,323.2
+Eastern Africa,subregion,1992,7524.49,19679,382.4
+Eastern Africa,subregion,1993,8022.79,18592,431.5
+Eastern Africa,subregion,1994,5523.09,17072,323.5
+Eastern Africa,subregion,1995,8723.29,19972,436.8
+Eastern Africa,subregion,1996,9323.6,21162,440.6
+Eastern Africa,subregion,1997,10224,22091,462.8
+Eastern Africa,subregion,1998,10324.43,22345,462
+Eastern Africa,subregion,1999,11517,23094,498.7
+Eastern Africa,subregion,2000,10471,21465,487.8
+Eastern Africa,subregion,2001,10686.45,22236,480.6
+Eastern Africa,subregion,2002,11936.8,24665,484
+Eastern Africa,subregion,2003,12737,25451,500.5
+Eastern Africa,subregion,2004,12436.23,23961,519
+Eastern Africa,subregion,2005,15888.54,28929,549.2
+Eastern Africa,subregion,2006,21287,41452,513.5
+Eastern Africa,subregion,2007,23500.67,47859,491
+Eastern Africa,subregion,2008,26496.59,54624,485.1
+Eastern Africa,subregion,2009,31533.61,64462,489.2
+Eastern Africa,subregion,2010,33035.62,64490,512.3
+Eastern Africa,subregion,2011,34037.49,70403,483.5
+Eastern Africa,subregion,2012,33039.48,64595,511.5
+Eastern Africa,subregion,2013,35040.13,70880,494.4
+Eastern Africa,subregion,2014,50405.89,94095,535.7
+Eastern Africa,subregion,2015,59578.86,102034,583.9
+Eastern Africa,subregion,2016,59220.63,103567,571.8
+Eastern Africa,subregion,2017,58876.6,104490,563.5
+Eastern Africa,subregion,2018,62042.88,107975,574.6
+Eastern Africa,subregion,2019,52218.52,93827,556.5
+Eastern Africa,subregion,2020,61608.16,104692,588.5
+Eastern Africa,subregion,2021,71706.52,123135,582.3
+Eastern Africa,subregion,2022,65655.73,112714,582.5
+Eastern Africa,subregion,2023,74904.8,119564,626.5
+Eastern Africa,subregion,2024,91043.68,147714,616.3
+Melanesia,subregion,1961,9961,28824,345.6
+Melanesia,subregion,1962,14849,32375,458.7
+Melanesia,subregion,1963,16500,34125,483.5
+Melanesia,subregion,1964,19325,57515,336
+Melanesia,subregion,1965,21249,41640,510.3
+Melanesia,subregion,1966,20042,38700,517.9
+Melanesia,subregion,1967,22198,46605,476.3
+Melanesia,subregion,1968,24987,54595,457.7
+Melanesia,subregion,1969,27357,56931,480.5
+Melanesia,subregion,1970,26990,56579,477
+Melanesia,subregion,1971,29599,56682,522.2
+Melanesia,subregion,1972,30253,61817,489.4
+Melanesia,subregion,1973,24107,64120,376
+Melanesia,subregion,1974,34158,72710,469.8
+Melanesia,subregion,1975,36969,79550,464.7
+Melanesia,subregion,1976,32802,77929,420.9
+Melanesia,subregion,1977,29463,82830,355.7
+Melanesia,subregion,1978,30858,85390,361.4
+Melanesia,subregion,1979,28453,78557,362.2
+Melanesia,subregion,1980,32406,81494,397.6
+Melanesia,subregion,1981,33345,84346,395.3
+Melanesia,subregion,1982,27235,82230,331.2
+Melanesia,subregion,1983,30262,84459,358.3
+Melanesia,subregion,1984,35427,82064,431.7
+Melanesia,subregion,1985,38169,86534,441.1
+Melanesia,subregion,1986,36117,95630,377.7
+Melanesia,subregion,1987,36317,100652,360.8
+Melanesia,subregion,1988,39645,101292,391.4
+Melanesia,subregion,1989,52212,106374,490.8
+Melanesia,subregion,1990,44817,103911,431.3
+Melanesia,subregion,1991,39098,92901,420.9
+Melanesia,subregion,1992,43137,103437,417
+Melanesia,subregion,1993,41302,99463,415.3
+Melanesia,subregion,1994,35980,92170,390.4
+Melanesia,subregion,1995,33360,82911,402.4
+Melanesia,subregion,1996,39529,99049,399.1
+Melanesia,subregion,1997,45736,103500,441.9
+Melanesia,subregion,1998,34900,107165,325.7
+Melanesia,subregion,1999,39034,106525,366.4
+Melanesia,subregion,2000,50689,107644,470.9
+Melanesia,subregion,2001,41642,97877,425.5
+Melanesia,subregion,2002,46470,109810,423.2
+Melanesia,subregion,2003,48623,112118,433.7
+Melanesia,subregion,2004,43958,108950,403.5
+Melanesia,subregion,2005,53669,123764,433.6
+Melanesia,subregion,2006,56261,132453,424.8
+Melanesia,subregion,2007,54628,132850,411.2
+Melanesia,subregion,2008,57339,144740,396.2
+Melanesia,subregion,2009,65458,158170,413.8
+Melanesia,subregion,2010,46480,111259,417.8
+Melanesia,subregion,2011,55296,134206,412
+Melanesia,subregion,2012,45326,111345,407.1
+Melanesia,subregion,2013,47923,117615,407.5
+Melanesia,subregion,2014,51960.22,126554,410.6
+Melanesia,subregion,2015,42295.34,127782,331
+Melanesia,subregion,2016,44503.4,107899,412.5
+Melanesia,subregion,2017,42425,104266,406.9
+Melanesia,subregion,2018,39015,97211,401.3
+Melanesia,subregion,2019,41020.5,102563,400
+Melanesia,subregion,2020,46154.1,116010,397.8
+Melanesia,subregion,2021,48465.34,120840,401.1
+Melanesia,subregion,2022,47631.31,118651,401.4
+Melanesia,subregion,2023,48818,121840,400.7
+Melanesia,subregion,2024,50915.9,127342,399.8
+Micronesia,subregion,1991,,,
+Micronesia,subregion,1992,,,
+Micronesia,subregion,1993,,,
+Micronesia,subregion,1994,,,
+Micronesia,subregion,1995,33,77,428.6
+Micronesia,subregion,1996,33.22,78,426.1
+Micronesia,subregion,1997,33.2,78,426.7
+Micronesia,subregion,1998,33.17,78,427.3
+Micronesia,subregion,1999,33.15,77,427.9
+Micronesia,subregion,2000,33.12,77,428.3
+Micronesia,subregion,2001,33.09,77,428.6
+Micronesia,subregion,2002,33.06,77,428.7
+Micronesia,subregion,2003,33.03,77,428.7
+Micronesia,subregion,2004,33,77,427.7
+Micronesia,subregion,2005,32.97,77,425.8
+Micronesia,subregion,2006,32.62,77,423.7
+Micronesia,subregion,2007,35,80,437.5
+Micronesia,subregion,2008,33.04,79,416.7
+Micronesia,subregion,2009,32.91,80,411.9
+Micronesia,subregion,2010,32.78,81,406.8
+Micronesia,subregion,2011,32.64,81,401.5
+Micronesia,subregion,2012,32.51,82,396
+Micronesia,subregion,2013,30,80,375
+Micronesia,subregion,2014,31.24,81,386.1
+Micronesia,subregion,2015,32.12,82,393.7
+Micronesia,subregion,2016,31.92,82,391.6
+Micronesia,subregion,2017,31.65,81,388.8
+Micronesia,subregion,2018,31.52,81,387.3
+Micronesia,subregion,2019,31.49,82,385.8
+Micronesia,subregion,2020,31.42,82,383.9
+Micronesia,subregion,2021,31.36,82,384.4
+Micronesia,subregion,2022,31.25,81,383.6
+Micronesia,subregion,2023,31.16,82,382.2
+Micronesia,subregion,2024,31.08,82,380.8
+Middle Africa,subregion,1961,120497,530900,227
+Middle Africa,subregion,1962,127401,532100,239.4
+Middle Africa,subregion,1963,136110,531850,255.9
+Middle Africa,subregion,1964,147212,530950,277.3
+Middle Africa,subregion,1965,130790,531300,246.2
+Middle Africa,subregion,1966,146392,559815,261.5
+Middle Africa,subregion,1967,148032,544337,271.9
+Middle Africa,subregion,1968,161658,550900,293.4
+Middle Africa,subregion,1969,156072,543920,286.9
+Middle Africa,subregion,1970,192589,567560,339.3
+Middle Africa,subregion,1971,185712,573322,323.9
+Middle Africa,subregion,1972,161496,480317,336.2
+Middle Africa,subregion,1973,169250,512392,330.3
+Middle Africa,subregion,1974,156265,492772,317.1
+Middle Africa,subregion,1975,127241,502810,253.1
+Middle Africa,subregion,1976,107145,559526,191.5
+Middle Africa,subregion,1977,130654,581459,224.7
+Middle Africa,subregion,1978,134430,577602,232.7
+Middle Africa,subregion,1979,150120,581261,258.3
+Middle Africa,subregion,1980,143021,597652,239.3
+Middle Africa,subregion,1981,144551,579761,249.3
+Middle Africa,subregion,1982,127185,560809,226.8
+Middle Africa,subregion,1983,128828,575500,223.9
+Middle Africa,subregion,1984,139261,567000,245.6
+Middle Africa,subregion,1985,136185,573620,237.4
+Middle Africa,subregion,1986,143236,556733,257.3
+Middle Africa,subregion,1987,154026,586272,262.7
+Middle Africa,subregion,1988,152398,567275,268.6
+Middle Africa,subregion,1989,147017,569064,258.3
+Middle Africa,subregion,1990,135529,505577,268.1
+Middle Africa,subregion,1991,125041.09,478396,261.4
+Middle Africa,subregion,1992,119120,481227,247.5
+Middle Africa,subregion,1993,118463.66,434084,272.9
+Middle Africa,subregion,1994,125657.51,469247,267.8
+Middle Africa,subregion,1995,153007.95,464918,329.1
+Middle Africa,subregion,1996,144500.96,479421,301.4
+Middle Africa,subregion,1997,144959.92,483556,299.8
+Middle Africa,subregion,1998,142804.17,475995,300
+Middle Africa,subregion,1999,134465.57,480412,279.9
+Middle Africa,subregion,2000,139581.75,476664,292.8
+Middle Africa,subregion,2001,137962.39,462509,298.3
+Middle Africa,subregion,2002,138237.86,442482,312.4
+Middle Africa,subregion,2003,168789.47,536460,314.6
+Middle Africa,subregion,2004,179421.51,569827,314.9
+Middle Africa,subregion,2005,151789.47,472246,321.4
+Middle Africa,subregion,2006,175408.87,502943,348.8
+Middle Africa,subregion,2007,224856.38,625520,359.5
+Middle Africa,subregion,2008,240356.45,655345,366.8
+Middle Africa,subregion,2009,246105.6,659564,373.1
+Middle Africa,subregion,2010,275082.94,732244,375.7
+Middle Africa,subregion,2011,251106.94,738305,340.1
+Middle Africa,subregion,2012,277290.6,722864,383.6
+Middle Africa,subregion,2013,286042,735221,389.1
+Middle Africa,subregion,2014,282063.64,787917,358
+Middle Africa,subregion,2015,323171.81,836310,386.4
+Middle Africa,subregion,2016,363418.08,923674,393.4
+Middle Africa,subregion,2017,344427.29,862984,399.1
+Middle Africa,subregion,2018,345247.81,763958,451.9
+Middle Africa,subregion,2019,339509.26,803548,422.5
+Middle Africa,subregion,2020,348619.69,705723,494
+Middle Africa,subregion,2021,336799.59,734029,458.8
+Middle Africa,subregion,2022,350200.44,775946,451.3
+Middle Africa,subregion,2023,357201.91,772477,462.4
+Middle Africa,subregion,2024,390300.65,837640,466
+Polynesia,subregion,1961,4300,8903,483
+Polynesia,subregion,1962,5065,12141,417.2
+Polynesia,subregion,1963,5100,10117,504.1
+Polynesia,subregion,1964,5100,10117,504.1
+Polynesia,subregion,1965,2300,6000,383.3
+Polynesia,subregion,1966,2900,8000,362.5
+Polynesia,subregion,1967,3300,8000,412.5
+Polynesia,subregion,1968,2750,7082,388.3
+Polynesia,subregion,1969,3200,6515,491.2
+Polynesia,subregion,1970,2600,7000,371.4
+Polynesia,subregion,1971,3100,7284,425.6
+Polynesia,subregion,1972,1700,5000,340
+Polynesia,subregion,1973,1400,5000,280
+Polynesia,subregion,1974,1600,5300,301.9
+Polynesia,subregion,1975,1600,5000,320
+Polynesia,subregion,1976,1500,5000,300
+Polynesia,subregion,1977,2200,5000,440
+Polynesia,subregion,1978,1241,5000,248.2
+Polynesia,subregion,1979,1632,5000,326.4
+Polynesia,subregion,1980,1216,5000,243.2
+Polynesia,subregion,1981,2100,7500,280
+Polynesia,subregion,1982,1300,5000,260
+Polynesia,subregion,1983,1220,5050,241.6
+Polynesia,subregion,1984,1520,4990,304.6
+Polynesia,subregion,1985,1220,4990,244.5
+Polynesia,subregion,1986,691,3050,226.6
+Polynesia,subregion,1987,720,2250,320
+Polynesia,subregion,1988,520,2250,231.1
+Polynesia,subregion,1989,615,2710,226.9
+Polynesia,subregion,1990,300,1400,214.3
+Polynesia,subregion,1991,220,1000,220
+Polynesia,subregion,1992,1000,4500,222.2
+Polynesia,subregion,1993,485.19,2215,219.1
+Polynesia,subregion,1994,400,1800,222.2
+Polynesia,subregion,1995,483.17,2212,218.5
+Polynesia,subregion,1996,484.77,2227,217.7
+Polynesia,subregion,1997,485.92,2239,217
+Polynesia,subregion,1998,487.23,2251,216.5
+Polynesia,subregion,1999,500,2300,217.4
+Polynesia,subregion,2000,497.1,2300,216.1
+Polynesia,subregion,2001,498.11,2300,216.6
+Polynesia,subregion,2002,498.8,2300,216.9
+Polynesia,subregion,2003,499.23,2300,217.1
+Polynesia,subregion,2004,498.9,2300,216.9
+Polynesia,subregion,2005,498.17,2300,216.6
+Polynesia,subregion,2006,497.8,2300,216.4
+Polynesia,subregion,2007,530,2350,225.5
+Polynesia,subregion,2008,491.33,2350,209.1
+Polynesia,subregion,2009,479.53,2350,204.1
+Polynesia,subregion,2010,464.49,2350,197.7
+Polynesia,subregion,2011,440,2400,183.3
+Polynesia,subregion,2012,450,2400,187.5
+Polynesia,subregion,2013,445,2400,185.4
+Polynesia,subregion,2014,476.63,2522,189
+Polynesia,subregion,2015,479.24,2532,189.3
+Polynesia,subregion,2016,478.83,2546,188.1
+Polynesia,subregion,2017,480.05,2573,186.6
+Polynesia,subregion,2018,479.11,2560,187.2
+Polynesia,subregion,2019,479.93,2581,185.9
+Polynesia,subregion,2020,480.36,2597,185
+Polynesia,subregion,2021,483.11,2604,185.5
+Polynesia,subregion,2022,483.21,2611,185.1
+Polynesia,subregion,2023,482.97,2622,184.2
+Polynesia,subregion,2024,482.72,2632,183.4
+South America,subregion,1961,235178,807870,291.1
+South America,subregion,1962,222517,799653,278.3
+South America,subregion,1963,228366,810121,281.9
+South America,subregion,1964,232385,766741,303.1
+South America,subregion,1965,251205,839357,299.3
+South America,subregion,1966,264709,752873,351.6
+South America,subregion,1967,297271,789286,376.6
+South America,subregion,1968,271596,760120,357.3
+South America,subregion,1969,299802,787060,380.9
+South America,subregion,1970,292072,797707,366.1
+South America,subregion,1971,333957,797148,418.9
+South America,subregion,1972,332772,778298,427.6
+South America,subregion,1973,305233,764807,399.1
+South America,subregion,1974,380860,868911,438.3
+South America,subregion,1975,408600,818208,499.4
+South America,subregion,1976,346979,775312,447.5
+South America,subregion,1977,372473,792213,470.2
+South America,subregion,1978,410476,873857,469.7
+South America,subregion,1979,470028,870204,540.1
+South America,subregion,1980,467794,898580,520.6
+South America,subregion,1981,476887,925308,515.4
+South America,subregion,1982,509204,966954,526.6
+South America,subregion,1983,484686,1020510,474.9
+South America,subregion,1984,467515,1016190,460.1
+South America,subregion,1985,626128,1102434,568
+South America,subregion,1986,622789,1161128,536.4
+South America,subregion,1987,470352,1156195,406.8
+South America,subregion,1988,547525,1202437,455.3
+South America,subregion,1989,565930,1203965,470.1
+South America,subregion,1990,443312,1214371,365.1
+South America,subregion,1991,505546.94,1202848,420.3
+South America,subregion,1992,513299.88,1282600,400.2
+South America,subregion,1993,516135.85,1280281,403.1
+South America,subregion,1994,496538.85,1230563,403.5
+South America,subregion,1995,482678.89,1313533,367.5
+South America,subregion,1996,440473,1215002,362.5
+South America,subregion,1997,461460.23,1267482,364.1
+South America,subregion,1998,410863.42,1207628,340.2
+South America,subregion,1999,390526.68,1172108,333.2
+South America,subregion,2000,344253,1296652,265.5
+South America,subregion,2001,341837,1281744,266.7
+South America,subregion,2002,314043,1138048,275.9
+South America,subregion,2003,344034.49,1132892,303.7
+South America,subregion,2004,372422.37,1161581,320.6
+South America,subregion,2005,386230.23,1174158,328.9
+South America,subregion,2006,388696.18,1189383,326.8
+South America,subregion,2007,382772.08,1195792,320.1
+South America,subregion,2008,400624.49,1229276,325.9
+South America,subregion,2009,446411.96,1250173,357.1
+South America,subregion,2010,479432.76,1256778,381.5
+South America,subregion,2011,533227.29,1327707,401.6
+South America,subregion,2012,527886.78,1383946,381.4
+South America,subregion,2013,540066.8,1422545,379.6
+South America,subregion,2014,588691.58,1394402,422.2
+South America,subregion,2015,636600.65,1473033,432.2
+South America,subregion,2016,587608.1,1525637,385.2
+South America,subregion,2017,686328.73,1400004,490.2
+South America,subregion,2018,740365.92,1435413,515.8
+South America,subregion,2019,822135.33,1486109,553.2
+South America,subregion,2020,854199.29,1573553,542.8
+South America,subregion,2021,867968.72,1608677,539.6
+South America,subregion,2022,908647.95,1580212,575
+South America,subregion,2023,934475.23,1608563,580.9
+South America,subregion,2024,961839.11,1635189,588.2
+South-eastern Asia,subregion,1961,4851,17180,282.4
+South-eastern Asia,subregion,1962,4917,18565,264.9
+South-eastern Asia,subregion,1963,4744,16979,279.4
+South-eastern Asia,subregion,1964,5995,19442,308.4
+South-eastern Asia,subregion,1965,6341,19971,317.5
+South-eastern Asia,subregion,1966,6892,19333,356.5
+South-eastern Asia,subregion,1967,7003,21126,331.5
+South-eastern Asia,subregion,1968,7674,21840,351.4
+South-eastern Asia,subregion,1969,8933,22391,399
+South-eastern Asia,subregion,1970,9258,20657,448.2
+South-eastern Asia,subregion,1971,10129,24113,420.1
+South-eastern Asia,subregion,1972,10321,24157,427.2
+South-eastern Asia,subregion,1973,12166,22294,545.7
+South-eastern Asia,subregion,1974,17791,27698,642.3
+South-eastern Asia,subregion,1975,20134,31096,647.5
+South-eastern Asia,subregion,1976,22299,34960,637.8
+South-eastern Asia,subregion,1977,25293,42858,590.2
+South-eastern Asia,subregion,1978,30477,39576,770.1
+South-eastern Asia,subregion,1979,40994,49148,834.1
+South-eastern Asia,subregion,1980,50117,59535,841.8
+South-eastern Asia,subregion,1981,66650,73095,911.8
+South-eastern Asia,subregion,1982,83928,88856,944.5
+South-eastern Asia,subregion,1983,93433,112969,827.1
+South-eastern Asia,subregion,1984,121656,151977,800.5
+South-eastern Asia,subregion,1985,139186,162005,859.1
+South-eastern Asia,subregion,1986,171291,214084,800.1
+South-eastern Asia,subregion,1987,226472,265661,852.5
+South-eastern Asia,subregion,1988,318852,359159,887.8
+South-eastern Asia,subregion,1989,363298,418385,868.3
+South-eastern Asia,subregion,1990,399626,476036,839.5
+South-eastern Asia,subregion,1991,414906,601315,690
+South-eastern Asia,subregion,1992,435113,585848,742.7
+South-eastern Asia,subregion,1993,466198,617199,755.3
+South-eastern Asia,subregion,1994,427268,647760,659.6
+South-eastern Asia,subregion,1995,418294,581879,718.9
+South-eastern Asia,subregion,1996,479249,584359,820.1
+South-eastern Asia,subregion,1997,444028,544146,816
+South-eastern Asia,subregion,1998,554529,537168,1032.3
+South-eastern Asia,subregion,1999,459310,785172,585
+South-eastern Asia,subregion,2000,499157.65,839757,594.4
+South-eastern Asia,subregion,2001,602594.06,837620,719.4
+South-eastern Asia,subregion,2002,673784.39,839115,803
+South-eastern Asia,subregion,2003,738684.63,1019300,724.7
+South-eastern Asia,subregion,2004,732054.78,1145725,638.9
+South-eastern Asia,subregion,2005,783656.86,1213486,645.8
+South-eastern Asia,subregion,2006,807957.8,949590,850.8
+South-eastern Asia,subregion,2007,781482.71,964145,810.5
+South-eastern Asia,subregion,2008,837652.55,1458129,574.5
+South-eastern Asia,subregion,2009,833787.35,1616465,515.8
+South-eastern Asia,subregion,2010,866204.1,1682860,514.7
+South-eastern Asia,subregion,2011,722331.25,1764748,409.3
+South-eastern Asia,subregion,2012,749449.08,1875660,399.6
+South-eastern Asia,subregion,2013,728812,1765328,412.8
+South-eastern Asia,subregion,2014,736803.18,1757355,419.3
+South-eastern Asia,subregion,2015,601380.79,1743155,345
+South-eastern Asia,subregion,2016,665096.2,1734612,383.4
+South-eastern Asia,subregion,2017,599007.94,1695348,353.3
+South-eastern Asia,subregion,2018,776387.24,1655573,469
+South-eastern Asia,subregion,2019,747596.21,1605029,465.8
+South-eastern Asia,subregion,2020,733010.26,1551945,472.3
+South-eastern Asia,subregion,2021,663447.81,1464491,453
+South-eastern Asia,subregion,2022,663850.16,1465199,453.1
+South-eastern Asia,subregion,2023,644945.78,1437378,448.7
+South-eastern Asia,subregion,2024,645790.23,1430900,451.3
+Southern Asia,subregion,1961,3378,13971,241.8
+Southern Asia,subregion,1962,3200,12048,265.6
+Southern Asia,subregion,1963,3300,10790,305.8
+Southern Asia,subregion,1964,2700,9955,271.2
+Southern Asia,subregion,1965,2200,10783,204
+Southern Asia,subregion,1966,2500,11403,219.2
+Southern Asia,subregion,1967,2700,11018,245.1
+Southern Asia,subregion,1968,2200,9339,235.6
+Southern Asia,subregion,1969,1800,9983,180.3
+Southern Asia,subregion,1970,2300,11256,204.3
+Southern Asia,subregion,1971,2200,9834,223.7
+Southern Asia,subregion,1972,2000,19740,101.3
+Southern Asia,subregion,1973,1300,9655,134.6
+Southern Asia,subregion,1974,2000,8978,222.8
+Southern Asia,subregion,1975,2000,8482,235.8
+Southern Asia,subregion,1976,1400,8417,166.3
+Southern Asia,subregion,1977,2000,8913,224.4
+Southern Asia,subregion,1978,2500,9190,272
+Southern Asia,subregion,1979,2800,8720,321.1
+Southern Asia,subregion,1980,8400,28459,295.2
+Southern Asia,subregion,1981,8700,28550,304.7
+Southern Asia,subregion,1982,9000,28520,315.6
+Southern Asia,subregion,1983,8500,28490,298.4
+Southern Asia,subregion,1984,8500,28020,303.4
+Southern Asia,subregion,1985,8500,27960,304
+Southern Asia,subregion,1986,8500,28352,299.8
+Southern Asia,subregion,1987,9500,28619,331.9
+Southern Asia,subregion,1988,9600,28750,333.9
+Southern Asia,subregion,1989,9900,28650,345.5
+Southern Asia,subregion,1990,10178,28566,356.3
+Southern Asia,subregion,1991,10639,28656,371.3
+Southern Asia,subregion,1992,11733,28529,411.3
+Southern Asia,subregion,1993,9400,25550,367.9
+Southern Asia,subregion,1994,10354,18036,574.1
+Southern Asia,subregion,1995,9362,16460,568.8
+Southern Asia,subregion,1996,9931,17588,564.6
+Southern Asia,subregion,1997,9397,18230,515.5
+Southern Asia,subregion,1998,9042,17800,508
+Southern Asia,subregion,1999,8918,18042,494.3
+Southern Asia,subregion,2000,10061,21615,465.5
+Southern Asia,subregion,2001,9950,20770,479.1
+Southern Asia,subregion,2002,9700,20980,462.3
+Southern Asia,subregion,2003,10427,24873,419.2
+Southern Asia,subregion,2004,11200,28067,399
+Southern Asia,subregion,2005,11130,30681,362.8
+Southern Asia,subregion,2006,11735,31891,368
+Southern Asia,subregion,2007,11620,32691,355.4
+Southern Asia,subregion,2008,12280,34575,355.2
+Southern Asia,subregion,2009,13570,36789,368.9
+Southern Asia,subregion,2010,14630,49030,298.4
+Southern Asia,subregion,2011,16030,59050,271.5
+Southern Asia,subregion,2012,14670,65530,223.9
+Southern Asia,subregion,2013,14610,68260,214
+Southern Asia,subregion,2014,16812,73174,229.8
+Southern Asia,subregion,2015,17667.06,80229,220.2
+Southern Asia,subregion,2016,18723,83240,224.9
+Southern Asia,subregion,2017,20485,84987,241
+Southern Asia,subregion,2018,22115,91225,242.4
+Southern Asia,subregion,2019,25499,95999,265.6
+Southern Asia,subregion,2020,27454.9,99815,275.1
+Southern Asia,subregion,2021,28348.6,104825,270.4
+Southern Asia,subregion,2022,29221,107789,271.1
+Southern Asia,subregion,2023,31320.8,110753,282.8
+Southern Asia,subregion,2024,31538,112725,279.8
+Western Africa,subregion,1961,713760,2758500,258.7
+Western Africa,subregion,1962,738910,2823500,261.7
+Western Africa,subregion,1963,785840,2857500,275
+Western Africa,subregion,1964,1042087,2909500,358.2
+Western Africa,subregion,1965,742652,2909500,255.3
+Western Africa,subregion,1966,822320,2450300,335.6
+Western Africa,subregion,1967,833777,2567000,324.8
+Western Africa,subregion,1968,692606,2436100,284.3
+Western Africa,subregion,1969,847108,2599800,325.8
+Western Africa,subregion,1970,926557,2624300,353.1
+Western Africa,subregion,1971,990826,2694574,367.7
+Western Africa,subregion,1972,873057,2665500,327.5
+Western Africa,subregion,1973,795378,2670000,297.9
+Western Africa,subregion,1974,866335,2650000,326.9
+Western Africa,subregion,1975,874689,2673500,327.2
+Western Africa,subregion,1976,766433,2599000,294.9
+Western Africa,subregion,1977,802204,2670200,300.4
+Western Africa,subregion,1978,771324,2723000,283.3
+Western Africa,subregion,1979,861416,2771700,310.8
+Western Africa,subregion,1980,879928,2824700,311.5
+Western Africa,subregion,1981,916005,2899300,315.9
+Western Africa,subregion,1982,756445,2664000,284
+Western Africa,subregion,1983,758021,2558600,296.3
+Western Africa,subregion,1984,929107,2644700,351.3
+Western Africa,subregion,1985,951467,2821700,337.2
+Western Africa,subregion,1986,1025585,2907600,352.7
+Western Africa,subregion,1987,1042928,2803483,372
+Western Africa,subregion,1988,1369342,3104971,441
+Western Africa,subregion,1989,1372819,2907086,472.2
+Western Africa,subregion,1990,1379485,3094761,445.7
+Western Africa,subregion,1991,1305230,2964051,440.4
+Western Africa,subregion,1992,1430971,2954909,484.3
+Western Africa,subregion,1993,1381329,2922590,472.6
+Western Africa,subregion,1994,1441839,3003299,480.1
+Western Africa,subregion,1995,1748100,3751119,466
+Western Africa,subregion,1996,1991700,3932144,506.5
+Western Africa,subregion,1997,1785300,3705005,481.9
+Western Africa,subregion,1998,2018379,4007530,503.6
+Western Africa,subregion,1999,1847345,4022898,459.2
+Western Africa,subregion,2000,2200801,4554768,483.2
+Western Africa,subregion,2001,1966119,4172037,471.3
+Western Africa,subregion,2002,1990370,4175274,476.7
+Western Africa,subregion,2003,2263246,4585000,493.6
+Western Africa,subregion,2004,2603813,5215940,499.2
+Western Africa,subregion,2005,2552299,5403450,472.3
+Western Africa,subregion,2006,2729371,5394290,506
+Western Africa,subregion,2007,2311262,5376920,429.8
+Western Africa,subregion,2008,2569858,5696630,451.1
+Western Africa,subregion,2009,2431578,5343662,455
+Western Africa,subregion,2010,2475744.4,5392843,459.1
+Western Africa,subregion,2011,2814075,5865455,479.8
+Western Africa,subregion,2012,2820770,5800323,486.3
+Western Africa,subregion,2013,2695981,5711186,472.1
+Western Africa,subregion,2014,2880630.97,6054951,475.7
+Western Africa,subregion,2015,2993286,6300122,475.1
+Western Africa,subregion,2016,2890654,6251200,462.4
+Western Africa,subregion,2017,3342603,6980104,478.9
+Western Africa,subregion,2018,3377239,6986007,483.4
+Western Africa,subregion,2019,3356591,6888828,487.3
+Western Africa,subregion,2020,3476008.24,7238732,480.2
+Western Africa,subregion,2021,3626144,7517108,482.4
+Western Africa,subregion,2022,3421562.32,7245736,472.2
+Western Africa,subregion,2023,2911959.49,6371713,457
+Western Africa,subregion,2024,2943413.17,6492661,453.3
+Land Locked Developing Countries (LLDCs),country group,1961,1127,4652,242.3
+Land Locked Developing Countries (LLDCs),country group,1962,1136,4984,227.9
+Land Locked Developing Countries (LLDCs),country group,1963,1135,4626,245.4
+Land Locked Developing Countries (LLDCs),country group,1964,1142,4856,235.2
+Land Locked Developing Countries (LLDCs),country group,1965,1150,5028,228.7
+Land Locked Developing Countries (LLDCs),country group,1966,1051,5071,207.3
+Land Locked Developing Countries (LLDCs),country group,1967,1273,5671,224.5
+Land Locked Developing Countries (LLDCs),country group,1968,1405,6511,215.8
+Land Locked Developing Countries (LLDCs),country group,1969,1472,6670,220.7
+Land Locked Developing Countries (LLDCs),country group,1970,1576,6660,236.6
+Land Locked Developing Countries (LLDCs),country group,1971,1925,6385,301.5
+Land Locked Developing Countries (LLDCs),country group,1972,2720,7785,349.4
+Land Locked Developing Countries (LLDCs),country group,1973,1610,7725,208.4
+Land Locked Developing Countries (LLDCs),country group,1974,2514,7915,317.6
+Land Locked Developing Countries (LLDCs),country group,1975,2915,8370,348.3
+Land Locked Developing Countries (LLDCs),country group,1976,3235,8470,381.9
+Land Locked Developing Countries (LLDCs),country group,1977,3270,8595,380.5
+Land Locked Developing Countries (LLDCs),country group,1978,2445,7580,322.6
+Land Locked Developing Countries (LLDCs),country group,1979,2235,7130,313.5
+Land Locked Developing Countries (LLDCs),country group,1980,2380,7190,331
+Land Locked Developing Countries (LLDCs),country group,1981,2365,7270,325.3
+Land Locked Developing Countries (LLDCs),country group,1982,2482,7280,340.9
+Land Locked Developing Countries (LLDCs),country group,1983,2490,7425,335.4
+Land Locked Developing Countries (LLDCs),country group,1984,3060,7646,400.2
+Land Locked Developing Countries (LLDCs),country group,1985,3248,7788,417.1
+Land Locked Developing Countries (LLDCs),country group,1986,3633,8100,448.5
+Land Locked Developing Countries (LLDCs),country group,1987,3784,8460,447.3
+Land Locked Developing Countries (LLDCs),country group,1988,3759,8940,420.5
+Land Locked Developing Countries (LLDCs),country group,1989,4087,11548,353.9
+Land Locked Developing Countries (LLDCs),country group,1990,4639,16273,285.1
+Land Locked Developing Countries (LLDCs),country group,1991,4865,17047,285.4
+Land Locked Developing Countries (LLDCs),country group,1992,4795,17129,279.9
+Land Locked Developing Countries (LLDCs),country group,1993,5264.66,17269,304.9
+Land Locked Developing Countries (LLDCs),country group,1994,5520.51,17227,320.5
+Land Locked Developing Countries (LLDCs),country group,1995,5906.95,17902,330
+Land Locked Developing Countries (LLDCs),country group,1996,6407.96,19250,332.9
+Land Locked Developing Countries (LLDCs),country group,1997,6762.08,19850,340.7
+Land Locked Developing Countries (LLDCs),country group,1998,6865.76,19948,344.2
+Land Locked Developing Countries (LLDCs),country group,1999,7772.57,20394,381.1
+Land Locked Developing Countries (LLDCs),country group,2000,8327.75,21135,394
+Land Locked Developing Countries (LLDCs),country group,2001,8352.36,21708,384.8
+Land Locked Developing Countries (LLDCs),country group,2002,7894.86,21451,368
+Land Locked Developing Countries (LLDCs),country group,2003,8073.47,20846,387.3
+Land Locked Developing Countries (LLDCs),country group,2004,8843.39,20892,423.3
+Land Locked Developing Countries (LLDCs),country group,2005,9437.66,21082,447.7
+Land Locked Developing Countries (LLDCs),country group,2006,13074,31340,417.2
+Land Locked Developing Countries (LLDCs),country group,2007,14955,40268,371.4
+Land Locked Developing Countries (LLDCs),country group,2008,17945,46476,386.1
+Land Locked Developing Countries (LLDCs),country group,2009,19610,53471,366.7
+Land Locked Developing Countries (LLDCs),country group,2010,19570.4,52552,372.4
+Land Locked Developing Countries (LLDCs),country group,2011,22704.01,60419,375.8
+Land Locked Developing Countries (LLDCs),country group,2012,20882.68,55474,376.4
+Land Locked Developing Countries (LLDCs),country group,2013,27440.04,67802,404.7
+Land Locked Developing Countries (LLDCs),country group,2014,34093.5,78162,436.2
+Land Locked Developing Countries (LLDCs),country group,2015,38208.09,79591,480.1
+Land Locked Developing Countries (LLDCs),country group,2016,41269.86,85557,482.4
+Land Locked Developing Countries (LLDCs),country group,2017,40648.82,87060,466.9
+Land Locked Developing Countries (LLDCs),country group,2018,40985.77,86704,472.7
+Land Locked Developing Countries (LLDCs),country group,2019,40967.49,85671,478.2
+Land Locked Developing Countries (LLDCs),country group,2020,41011.41,84225,486.9
+Land Locked Developing Countries (LLDCs),country group,2021,52683.22,104358,504.8
+Land Locked Developing Countries (LLDCs),country group,2022,49304.59,97357,506.4
+Land Locked Developing Countries (LLDCs),country group,2023,45968.07,89423,514
+Land Locked Developing Countries (LLDCs),country group,2024,60960.9,116228,524.5
+Least Developed Countries (LDCs),country group,1961,35510,98874,359.1
+Least Developed Countries (LDCs),country group,1962,38724,104185,371.7
+Least Developed Countries (LDCs),country group,1963,37281,103490,360.2
+Least Developed Countries (LDCs),country group,1964,43676,110781,394.3
+Least Developed Countries (LDCs),country group,1965,38003,110745,343.2
+Least Developed Countries (LDCs),country group,1966,44430,116160,382.5
+Least Developed Countries (LDCs),country group,1967,45743,118173,387.1
+Least Developed Countries (LDCs),country group,1968,48929,126145,387.9
+Least Developed Countries (LDCs),country group,1969,49927,125682,397.2
+Least Developed Countries (LDCs),country group,1970,57721,140380,411.2
+Least Developed Countries (LDCs),country group,1971,61232,142069,431
+Least Developed Countries (LDCs),country group,1972,53816,145290,370.4
+Least Developed Countries (LDCs),country group,1973,52220,143980,362.7
+Least Developed Countries (LDCs),country group,1974,47711,149055,320.1
+Least Developed Countries (LDCs),country group,1975,49651,145920,340.3
+Least Developed Countries (LDCs),country group,1976,44849,143110,313.4
+Least Developed Countries (LDCs),country group,1977,44712,142210,314.4
+Least Developed Countries (LDCs),country group,1978,46893,157445,297.8
+Least Developed Countries (LDCs),country group,1979,52609,161275,326.2
+Least Developed Countries (LDCs),country group,1980,50048,159897,313
+Least Developed Countries (LDCs),country group,1981,48558,171995,282.3
+Least Developed Countries (LDCs),country group,1982,55492,186013,298.3
+Least Developed Countries (LDCs),country group,1983,57294,183065,313
+Least Developed Countries (LDCs),country group,1984,55648,189665,293.4
+Least Developed Countries (LDCs),country group,1985,61013,198765,307
+Least Developed Countries (LDCs),country group,1986,62859,199826,314.6
+Least Developed Countries (LDCs),country group,1987,63426,205179,309.1
+Least Developed Countries (LDCs),country group,1988,60329,190767,316.2
+Least Developed Countries (LDCs),country group,1989,66938,208477,321.1
+Least Developed Countries (LDCs),country group,1990,60520,207025,292.3
+Least Developed Countries (LDCs),country group,1991,55553.29,191943,289.4
+Least Developed Countries (LDCs),country group,1992,40351.49,139086,290.1
+Least Developed Countries (LDCs),country group,1993,45429.45,147717,307.5
+Least Developed Countries (LDCs),country group,1994,49314.6,155173,317.8
+Least Developed Countries (LDCs),country group,1995,50476.24,152496,331
+Least Developed Countries (LDCs),country group,1996,58047.57,175744,330.3
+Least Developed Countries (LDCs),country group,1997,54679.19,151530,360.8
+Least Developed Countries (LDCs),country group,1998,67286.6,186024,361.7
+Least Developed Countries (LDCs),country group,1999,54702.67,165394,330.7
+Least Developed Countries (LDCs),country group,2000,52756.4,175730,300.2
+Least Developed Countries (LDCs),country group,2001,51389.7,164273,312.8
+Least Developed Countries (LDCs),country group,2002,52468.04,159021,329.9
+Least Developed Countries (LDCs),country group,2003,61884.1,181436,341.1
+Least Developed Countries (LDCs),country group,2004,77597.52,192474,403.2
+Least Developed Countries (LDCs),country group,2005,118497.87,249359,475.2
+Least Developed Countries (LDCs),country group,2006,140617.66,275196,511
+Least Developed Countries (LDCs),country group,2007,151691.75,304950,497.4
+Least Developed Countries (LDCs),country group,2008,186597.6,347354,537.2
+Least Developed Countries (LDCs),country group,2009,187442.08,348996,537.1
+Least Developed Countries (LDCs),country group,2010,199573.14,383489,520.4
+Least Developed Countries (LDCs),country group,2011,270920.45,494635,547.7
+Least Developed Countries (LDCs),country group,2012,126544.91,321492,393.6
+Least Developed Countries (LDCs),country group,2013,102289.13,286637,356.9
+Least Developed Countries (LDCs),country group,2014,131115.6,323640,405.1
+Least Developed Countries (LDCs),country group,2015,126345.69,297512,424.7
+Least Developed Countries (LDCs),country group,2016,191962.96,544765,352.4
+Least Developed Countries (LDCs),country group,2017,173036.93,431882,400.7
+Least Developed Countries (LDCs),country group,2018,181684.08,441601,411.4
+Least Developed Countries (LDCs),country group,2019,146095.57,349542,418
+Least Developed Countries (LDCs),country group,2020,216631.04,508095,426.4
+Least Developed Countries (LDCs),country group,2021,173782.4,448183,387.7
+Least Developed Countries (LDCs),country group,2022,195704.65,485456,403.1
+Least Developed Countries (LDCs),country group,2023,214003.08,546217,391.8
+Least Developed Countries (LDCs),country group,2024,325992.61,757861,430.1
+Low Income Food Deficit Countries (LIFDCs),country group,1961,111578,483900,230.6
+Low Income Food Deficit Countries (LIFDCs),country group,1962,115410,489185,235.9
+Low Income Food Deficit Countries (LIFDCs),country group,1963,123221,488660,252.2
+Low Income Food Deficit Countries (LIFDCs),country group,1964,136092,495906,274.4
+Low Income Food Deficit Countries (LIFDCs),country group,1965,117603,495835,237.2
+Low Income Food Deficit Countries (LIFDCs),country group,1966,131890,516210,255.5
+Low Income Food Deficit Countries (LIFDCs),country group,1967,140005,503398,278.1
+Low Income Food Deficit Countries (LIFDCs),country group,1968,152190,500780,303.9
+Low Income Food Deficit Countries (LIFDCs),country group,1969,159491,504332,316.2
+Low Income Food Deficit Countries (LIFDCs),country group,1970,192839,533470,361.5
+Low Income Food Deficit Countries (LIFDCs),country group,1971,201978,545001,370.6
+Low Income Food Deficit Countries (LIFDCs),country group,1972,182658,475527,384.1
+Low Income Food Deficit Countries (LIFDCs),country group,1973,186374,504952,369.1
+Low Income Food Deficit Countries (LIFDCs),country group,1974,170018,492367,345.3
+Low Income Food Deficit Countries (LIFDCs),country group,1975,148463,502130,295.7
+Low Income Food Deficit Countries (LIFDCs),country group,1976,129868,557906,232.8
+Low Income Food Deficit Countries (LIFDCs),country group,1977,154873,579656,267.2
+Low Income Food Deficit Countries (LIFDCs),country group,1978,160078,587527,272.5
+Low Income Food Deficit Countries (LIFDCs),country group,1979,178531,595086,300
+Low Income Food Deficit Countries (LIFDCs),country group,1980,169369,608470,278.4
+Low Income Food Deficit Countries (LIFDCs),country group,1981,168704,601106,280.7
+Low Income Food Deficit Countries (LIFDCs),country group,1982,162649,597422,272.3
+Low Income Food Deficit Countries (LIFDCs),country group,1983,166693,609865,273.3
+Low Income Food Deficit Countries (LIFDCs),country group,1984,176877,610515,289.7
+Low Income Food Deficit Countries (LIFDCs),country group,1985,179633,625755,287.1
+Low Income Food Deficit Countries (LIFDCs),country group,1986,186080,611209,304.4
+Low Income Food Deficit Countries (LIFDCs),country group,1987,195371,644551,303.1
+Low Income Food Deficit Countries (LIFDCs),country group,1988,188764,610442,309.2
+Low Income Food Deficit Countries (LIFDCs),country group,1989,191808,629231,304.8
+Low Income Food Deficit Countries (LIFDCs),country group,1990,174017,564923,308
+Low Income Food Deficit Countries (LIFDCs),country group,1991,158306.2,538253,294.1
+Low Income Food Deficit Countries (LIFDCs),country group,1992,136461.49,476847,286.2
+Low Income Food Deficit Countries (LIFDCs),country group,1993,143441.45,468320,306.3
+Low Income Food Deficit Countries (LIFDCs),country group,1994,155350.6,503785,308.4
+Low Income Food Deficit Countries (LIFDCs),country group,1995,184459.24,512188,360.1
+Low Income Food Deficit Countries (LIFDCs),country group,1996,183084.57,542588,337.4
+Low Income Food Deficit Countries (LIFDCs),country group,1997,179430.35,523750,342.6
+Low Income Food Deficit Countries (LIFDCs),country group,1998,190727.19,558888,341.3
+Low Income Food Deficit Countries (LIFDCs),country group,1999,169838.67,534836,317.6
+Low Income Food Deficit Countries (LIFDCs),country group,2000,174302.75,544097,320.4
+Low Income Food Deficit Countries (LIFDCs),country group,2001,172733.81,526625,328
+Low Income Food Deficit Countries (LIFDCs),country group,2002,176036.65,520320,338.3
+Low Income Food Deficit Countries (LIFDCs),country group,2003,213504.47,622347,343.1
+Low Income Food Deficit Countries (LIFDCs),country group,2004,241635.62,675370,357.8
+Low Income Food Deficit Countries (LIFDCs),country group,2005,254590.2,639235,398.3
+Low Income Food Deficit Countries (LIFDCs),country group,2006,303147,711095,426.3
+Low Income Food Deficit Countries (LIFDCs),country group,2007,361213.67,847687,426.1
+Low Income Food Deficit Countries (LIFDCs),country group,2008,413202.59,931091,443.8
+Low Income Food Deficit Countries (LIFDCs),country group,2009,420266.13,943540,445.4
+Low Income Food Deficit Countries (LIFDCs),country group,2010,460877.75,1047734,439.9
+Low Income Food Deficit Countries (LIFDCs),country group,2011,507475.59,1157574,438.4
+Low Income Food Deficit Countries (LIFDCs),country group,2012,395934.41,992016,399.1
+Low Income Food Deficit Countries (LIFDCs),country group,2013,381019.13,966432,394.3
+Low Income Food Deficit Countries (LIFDCs),country group,2014,402776.45,1045804,385.1
+Low Income Food Deficit Countries (LIFDCs),country group,2015,438366.15,1067475,410.7
+Low Income Food Deficit Countries (LIFDCs),country group,2016,540587.88,1401699,385.7
+Low Income Food Deficit Countries (LIFDCs),country group,2017,500158.99,1209792,413.4
+Low Income Food Deficit Countries (LIFDCs),country group,2018,505322.47,1112533,454.2
+Low Income Food Deficit Countries (LIFDCs),country group,2019,461360.21,1061682,434.6
+Low Income Food Deficit Countries (LIFDCs),country group,2020,536566.56,1111137,482.9
+Low Income Food Deficit Countries (LIFDCs),country group,2021,487157.81,1092636,445.9
+Low Income Food Deficit Countries (LIFDCs),country group,2022,505703.84,1135826,445.2
+Low Income Food Deficit Countries (LIFDCs),country group,2023,528676.29,1192128,443.5
+Low Income Food Deficit Countries (LIFDCs),country group,2024,666200.32,1456862,457.3
+Net Food Importing Developing Countries (NFIDCs),country group,1961,201720,588807,342.6
+Net Food Importing Developing Countries (NFIDCs),country group,1962,230447,612396,376.3
+Net Food Importing Developing Countries (NFIDCs),country group,1963,241557,628548,384.3
+Net Food Importing Developing Countries (NFIDCs),country group,1964,271349,645764,420.2
+Net Food Importing Developing Countries (NFIDCs),country group,1965,226228,652620,346.6
+Net Food Importing Developing Countries (NFIDCs),country group,1966,266440,692538,384.7
+Net Food Importing Developing Countries (NFIDCs),country group,1967,263332,705920,373
+Net Food Importing Developing Countries (NFIDCs),country group,1968,265875,729226,364.6
+Net Food Importing Developing Countries (NFIDCs),country group,1969,297017,738174,402.4
+Net Food Importing Developing Countries (NFIDCs),country group,1970,320319,809121,395.9
+Net Food Importing Developing Countries (NFIDCs),country group,1971,362097,813315,445.2
+Net Food Importing Developing Countries (NFIDCs),country group,1972,315623,852509,370.2
+Net Food Importing Developing Countries (NFIDCs),country group,1973,336359,898006,374.6
+Net Food Importing Developing Countries (NFIDCs),country group,1974,367046,880747,416.7
+Net Food Importing Developing Countries (NFIDCs),country group,1975,354191,885836,399.8
+Net Food Importing Developing Countries (NFIDCs),country group,1976,344495,915490,376.3
+Net Food Importing Developing Countries (NFIDCs),country group,1977,420708,1090418,385.8
+Net Food Importing Developing Countries (NFIDCs),country group,1978,440778,1147642,384.1
+Net Food Importing Developing Countries (NFIDCs),country group,1979,526221,1201225,438.1
+Net Food Importing Developing Countries (NFIDCs),country group,1980,531510,1242106,427.9
+Net Food Importing Developing Countries (NFIDCs),country group,1981,583422,1327517,439.5
+Net Food Importing Developing Countries (NFIDCs),country group,1982,488077,1422308,343.2
+Net Food Importing Developing Countries (NFIDCs),country group,1983,547741,1425993,384.1
+Net Food Importing Developing Countries (NFIDCs),country group,1984,697231,1485762,469.3
+Net Food Importing Developing Countries (NFIDCs),country group,1985,685139,1550944,441.8
+Net Food Importing Developing Countries (NFIDCs),country group,1986,748119,1640333,456.1
+Net Food Importing Developing Countries (NFIDCs),country group,1987,813795,1770365,459.7
+Net Food Importing Developing Countries (NFIDCs),country group,1988,979825,2044913,479.2
+Net Food Importing Developing Countries (NFIDCs),country group,1989,944633,1862015,507.3
+Net Food Importing Developing Countries (NFIDCs),country group,1990,959608,2062350,465.3
+Net Food Importing Developing Countries (NFIDCs),country group,1991,918941.14,1888602,486.6
+Net Food Importing Developing Countries (NFIDCs),country group,1992,956640.03,1877845,509.4
+Net Food Importing Developing Countries (NFIDCs),country group,1993,951923.87,1858690,512.1
+Net Food Importing Developing Countries (NFIDCs),country group,1994,965529.8,1932474,499.6
+Net Food Importing Developing Countries (NFIDCs),country group,1995,1285276.91,2361987,544.2
+Net Food Importing Developing Countries (NFIDCs),country group,1996,1411886.44,2522160,559.8
+Net Food Importing Developing Countries (NFIDCs),country group,1997,1277834.69,2264060,564.4
+Net Food Importing Developing Countries (NFIDCs),country group,1998,1382046.67,2283896,605.1
+Net Food Importing Developing Countries (NFIDCs),country group,1999,1291303.33,2307729,559.6
+Net Food Importing Developing Countries (NFIDCs),country group,2000,1546168.59,2476438,624.4
+Net Food Importing Developing Countries (NFIDCs),country group,2001,1359442.77,2200001,617.9
+Net Food Importing Developing Countries (NFIDCs),country group,2002,1414338.17,2310801,612.1
+Net Food Importing Developing Countries (NFIDCs),country group,2003,1509655.9,2447064,616.9
+Net Food Importing Developing Countries (NFIDCs),country group,2004,1585862.36,2510615,631.7
+Net Food Importing Developing Countries (NFIDCs),country group,2005,1487131.47,2729285,544.9
+Net Food Importing Developing Countries (NFIDCs),country group,2006,1653449.16,2852348,579.7
+Net Food Importing Developing Countries (NFIDCs),country group,2007,1481326.07,2970336,498.7
+Net Food Importing Developing Countries (NFIDCs),country group,2008,1675747.94,2940250,569.9
+Net Food Importing Developing Countries (NFIDCs),country group,2009,1531318.6,2818813,543.2
+Net Food Importing Developing Countries (NFIDCs),country group,2010,1635062.75,2973807,549.8
+Net Food Importing Developing Countries (NFIDCs),country group,2011,1923642.47,3500858,549.5
+Net Food Importing Developing Countries (NFIDCs),country group,2012,1787699.69,3392153,527
+Net Food Importing Developing Countries (NFIDCs),country group,2013,1727927.1,3357378,514.7
+Net Food Importing Developing Countries (NFIDCs),country group,2014,1952983.18,3764484,518.8
+Net Food Importing Developing Countries (NFIDCs),country group,2015,2122858.86,4127894,514.3
+Net Food Importing Developing Countries (NFIDCs),country group,2016,2049516.09,4104518,499.3
+Net Food Importing Developing Countries (NFIDCs),country group,2017,2449320.07,4822563,507.9
+Net Food Importing Developing Countries (NFIDCs),country group,2018,2550624.64,4939171,516.4
+Net Food Importing Developing Countries (NFIDCs),country group,2019,2635643,5088947,517.9
+Net Food Importing Developing Countries (NFIDCs),country group,2020,2689292.28,5236013,513.6
+Net Food Importing Developing Countries (NFIDCs),country group,2021,2669379.03,5269824,506.5
+Net Food Importing Developing Countries (NFIDCs),country group,2022,2840335.6,5664507,501.4
+Net Food Importing Developing Countries (NFIDCs),country group,2023,2299854,4605014,499.4
+Net Food Importing Developing Countries (NFIDCs),country group,2024,2467979.82,4976006,496
+Small Island Developing States (SIDS),country group,1961,76617,196655,389.6
+Small Island Developing States (SIDS),country group,1962,81025,205098,395.1
+Small Island Developing States (SIDS),country group,1963,86392,210423,410.6
+Small Island Developing States (SIDS),country group,1964,91675,228937,400.4
+Small Island Developing States (SIDS),country group,1965,73343,200682,365.5
+Small Island Developing States (SIDS),country group,1966,76979,202642,379.9
+Small Island Developing States (SIDS),country group,1967,76954,207648,370.6
+Small Island Developing States (SIDS),country group,1968,82309,218074,377.4
+Small Island Developing States (SIDS),country group,1969,78531,212339,369.8
+Small Island Developing States (SIDS),country group,1970,93367,249843,373.7
+Small Island Developing States (SIDS),country group,1971,89731,233911,383.6
+Small Island Developing States (SIDS),country group,1972,94011,252891,371.7
+Small Island Developing States (SIDS),country group,1973,86228,252650,341.3
+Small Island Developing States (SIDS),country group,1974,98214,265716,369.6
+Small Island Developing States (SIDS),country group,1975,91819,252021,364.3
+Small Island Developing States (SIDS),country group,1976,87150,257939,337.9
+Small Island Developing States (SIDS),country group,1977,84116,267050,315
+Small Island Developing States (SIDS),country group,1978,90414,270552,334.2
+Small Island Developing States (SIDS),country group,1979,86606,267709,323.5
+Small Island Developing States (SIDS),country group,1980,78643,259645,302.9
+Small Island Developing States (SIDS),country group,1981,86630,271608,319
+Small Island Developing States (SIDS),country group,1982,82520,300912,274.2
+Small Island Developing States (SIDS),country group,1983,92484,304847,303.4
+Small Island Developing States (SIDS),country group,1984,97056,280825,345.6
+Small Island Developing States (SIDS),country group,1985,91199,275959,330.5
+Small Island Developing States (SIDS),country group,1986,91320,295472,309.1
+Small Island Developing States (SIDS),country group,1987,98519,351665,280.2
+Small Island Developing States (SIDS),country group,1988,97151,300411,323.4
+Small Island Developing States (SIDS),country group,1989,117702,296369,397.1
+Small Island Developing States (SIDS),country group,1990,105618,298061,354.4
+Small Island Developing States (SIDS),country group,1991,102095.89,281525,362.7
+Small Island Developing States (SIDS),country group,1992,110525.38,291811,378.8
+Small Island Developing States (SIDS),country group,1993,113727.83,295236,385.2
+Small Island Developing States (SIDS),country group,1994,116883.22,293600,398.1
+Small Island Developing States (SIDS),country group,1995,112233.24,310616,361.3
+Small Island Developing States (SIDS),country group,1996,119009.41,305158,390
+Small Island Developing States (SIDS),country group,1997,113357.22,308187,367.8
+Small Island Developing States (SIDS),country group,1998,110250.74,322457,341.9
+Small Island Developing States (SIDS),country group,1999,80150.31,277765,288.6
+Small Island Developing States (SIDS),country group,2000,103841.96,328382,316.2
+Small Island Developing States (SIDS),country group,2001,100202.47,277531,361
+Small Island Developing States (SIDS),country group,2002,106527.38,300240,354.8
+Small Island Developing States (SIDS),country group,2003,109709.95,303095,362
+Small Island Developing States (SIDS),country group,2004,105007.21,294903,356.1
+Small Island Developing States (SIDS),country group,2005,96650.2,323611,298.7
+Small Island Developing States (SIDS),country group,2006,115909.09,340357,340.6
+Small Island Developing States (SIDS),country group,2007,113821.77,345008,329.9
+Small Island Developing States (SIDS),country group,2008,117305.01,350489,334.7
+Small Island Developing States (SIDS),country group,2009,136627.88,370378,368.9
+Small Island Developing States (SIDS),country group,2010,122491.6,328408,373
+Small Island Developing States (SIDS),country group,2011,126710.47,352409,359.6
+Small Island Developing States (SIDS),country group,2012,137520.16,327973,419.3
+Small Island Developing States (SIDS),country group,2013,136785.83,342189,399.7
+Small Island Developing States (SIDS),country group,2014,146385.14,363759,402.4
+Small Island Developing States (SIDS),country group,2015,142083.27,365755,388.5
+Small Island Developing States (SIDS),country group,2016,150330.07,353069,425.8
+Small Island Developing States (SIDS),country group,2017,139374.97,320534,434.8
+Small Island Developing States (SIDS),country group,2018,136324.6,314501,433.5
+Small Island Developing States (SIDS),country group,2019,129885.03,319081,407.1
+Small Island Developing States (SIDS),country group,2020,133978.25,348741,384.2
+Small Island Developing States (SIDS),country group,2021,128868.71,335392,384.2
+Small Island Developing States (SIDS),country group,2022,134670.3,379530,354.8
+Small Island Developing States (SIDS),country group,2023,119567.95,296306,403.5
+Small Island Developing States (SIDS),country group,2024,120174.47,306089,392.6
